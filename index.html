@@ -5,13 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>RIFF LAB — Elektro Gitar Başlangıç İstasyonu</title>
 
-  <!-- Mobil Uygulama (PWA Benzeri) Meta Etiketleri & Inline SVG Gitar Penası İkonu -->
-  <meta name="theme-color" content="#090b10" />
+  <!-- Mobil Uygulama Meta Etiketleri & Inline SVG Gitar Penası İkonu -->
+  <meta name="theme-color" content="#080a0f" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="RIFF LAB" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300f0ff'/%3E%3Cstop offset='100%25' stop-color='%23ff2a85'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 4 C14 4 8 16 10 30 C12 45 26 58 32 60 C38 58 52 45 54 30 C56 16 50 4 32 4 Z' fill='%23111622' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M35 14 L21 34 L31 34 L27 50 L43 28 L33 28 Z' fill='%2300f0ff'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090b10'/%3E%3Cpath d='M32 8 C16 8 11 18 13 31 C15 44 27 55 32 57 C37 55 49 44 51 31 C53 18 48 8 32 8 Z' fill='%23151b2b' stroke='%2300f0ff' stroke-width='3.5'/%3E%3Cpath d='M35 16 L22 34 L31 34 L28 48 L42 28 L33 28 Z' fill='%23ff2a85'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,7 +18,7 @@
 
   <style>
     /* =========================================================================
-       1. 5 ÖZEL GÖRSEL TEMA (CSS DEĞİŞKENLERİ)
+       1. 5 ÖZEL GÖRSEL TEMA (neon, amp, punk, synth, studio)
        ========================================================================= */
     :root {
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -35,8 +34,8 @@
     [data-theme="neon"] {
       --bg-page: #080a0f;
       --bg-pattern: radial-gradient(rgba(0, 240, 255, 0.07) 1px, transparent 1px),
-                    radial-gradient(circle at 12% 8%, rgba(0, 240, 255, 0.12), transparent 38%),
-                    radial-gradient(circle at 88% 12%, rgba(255, 42, 133, 0.11), transparent 38%);
+                    radial-gradient(circle at 12% 8%, rgba(0, 240, 255, 0.13), transparent 38%),
+                    radial-gradient(circle at 88% 12%, rgba(255, 42, 133, 0.12), transparent 38%);
       --bg-pattern-size: 20px 20px, 100% 100%, 100% 100%;
       --panel-bg: linear-gradient(180deg, #141925 0%, #0d1018 100%);
       --panel-inset: #06080c;
@@ -52,8 +51,8 @@
       --warn-flat: #ffbe0b;
       --warn-sharp: #ff2a5f;
       --shadow-panel: 0 14px 36px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-      --glow-1: 0 0 18px rgba(0, 240, 255, 0.3);
-      --glow-2: 0 0 18px rgba(255, 42, 133, 0.32);
+      --glow-1: 0 0 18px rgba(0, 240, 255, 0.32);
+      --glow-2: 0 0 18px rgba(255, 42, 133, 0.34);
       --glow-3: 0 0 22px rgba(0, 255, 136, 0.38);
       --btn-primary-bg: linear-gradient(135deg, #00e5ff, #0088cc);
       --btn-primary-text: #03111a;
@@ -66,11 +65,11 @@
       --font-display: 'Inter', sans-serif;
     }
 
-    /* TEMA 2: TÜPLÜ AMFİ (VINTAGE) */
-    [data-theme="vintage"] {
+    /* TEMA 2: TÜPLÜ AMFİ (amp) */
+    [data-theme="amp"] {
       --bg-page: #140f0b;
-      --bg-pattern: repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.035) 0, rgba(212, 175, 55, 0.035) 2px, transparent 2px, transparent 8px),
-                    radial-gradient(circle at 50% 0%, rgba(255, 145, 0, 0.16), transparent 55%);
+      --bg-pattern: repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.04) 0, rgba(212, 175, 55, 0.04) 2px, transparent 2px, transparent 8px),
+                    radial-gradient(circle at 50% 0%, rgba(255, 145, 0, 0.18), transparent 55%);
       --bg-pattern-size: 16px 16px, 100% 100%;
       --panel-bg: linear-gradient(180deg, #251b14 0%, #17100b 100%);
       --panel-inset: #0f0b08;
@@ -100,10 +99,10 @@
       --font-display: 'Playfair Display', Georgia, serif;
     }
 
-    /* TEMA 3: GARAJ PUNK (ZINE) */
+    /* TEMA 3: GARAJ PUNK (punk) */
     [data-theme="punk"] {
       --bg-page: #101010;
-      --bg-pattern: repeating-linear-gradient(-45deg, rgba(234, 255, 0, 0.035) 0, rgba(234, 255, 0, 0.035) 4px, transparent 4px, transparent 14px);
+      --bg-pattern: repeating-linear-gradient(-45deg, rgba(234, 255, 0, 0.04) 0, rgba(234, 255, 0, 0.04) 4px, transparent 4px, transparent 14px);
       --bg-pattern-size: 24px 24px;
       --panel-bg: #171717;
       --panel-inset: #0a0a0a;
@@ -133,8 +132,8 @@
       --font-display: 'Space Grotesk', Impact, sans-serif;
     }
 
-    /* TEMA 4: 80'LER SYNTHWAVE */
-    [data-theme="synthwave"] {
+    /* TEMA 4: 80'LER SYNTHWAVE (synth) */
+    [data-theme="synth"] {
       --bg-page: #110624;
       --bg-pattern: linear-gradient(rgba(255, 46, 147, 0.09) 1px, transparent 1px),
                     linear-gradient(90deg, rgba(0, 245, 212, 0.09) 1px, transparent 1px),
@@ -168,7 +167,7 @@
       --font-display: 'Orbitron', 'Inter', sans-serif;
     }
 
-    /* TEMA 5: STÜDYO PRO */
+    /* TEMA 5: STÜDYO PRO (studio) */
     [data-theme="studio"] {
       --bg-page: #10141a;
       --bg-pattern: linear-gradient(180deg, #151a22 0%, #0e1217 100%);
@@ -218,10 +217,19 @@
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9998;
+    }
+
     .app-shell {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 12px 12px 76px;
+      padding: 12px 12px 84px;
     }
 
     /* =========================================================================
@@ -261,7 +269,7 @@
       background: var(--panel-inset);
       color: var(--text-muted);
       font-family: var(--font-sans);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.18s;
@@ -276,7 +284,7 @@
     .theme-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
 
     /* =========================================================================
-       4. HEADER: RIFF LAB, SAHNE ADI, RÜTBE, SERİ & XP
+       4. HEADER: RIFF LAB, SAHNE ADI, BULUT SENKRONİZASYONU & XP
        ========================================================================= */
     .amp-header {
       background: var(--panel-bg);
@@ -322,7 +330,7 @@
       font-family: var(--font-display);
       font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 1.6px;
+      letter-spacing: 1.5px;
       color: var(--accent-1);
       font-weight: 900;
     }
@@ -332,7 +340,7 @@
       border: none;
       color: var(--text-main);
       font-family: var(--font-display);
-      font-size: 1.25rem;
+      font-size: 1.24rem;
       font-weight: 800;
       cursor: pointer;
       display: inline-flex;
@@ -352,39 +360,46 @@
       padding: 4px 10px;
       border-radius: var(--radius-sm);
       outline: none;
-      width: 200px;
+      width: 210px;
     }
 
-    .badges-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .badges-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 
     .stat-pill {
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 5px 11px;
+      padding: 5px 10px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 800;
       background: var(--panel-inset);
       border: var(--border-w) solid var(--border-color);
       color: var(--text-main);
     }
 
-    .rank-pill {
-      border-color: var(--accent-2);
-      color: var(--accent-2);
-      box-shadow: var(--glow-2);
-    }
+    .rank-pill { border-color: var(--accent-2); color: var(--accent-2); box-shadow: var(--glow-2); }
+    .streak-pill { border-color: var(--warn-flat); color: var(--warn-flat); }
+    .sync-pill { cursor: pointer; transition: all 0.15s; }
+    .sync-pill:hover { border-color: var(--accent-1); }
 
-    .streak-pill {
-      border-color: var(--warn-flat);
-      color: var(--warn-flat);
+    .icon-btn {
+      background: var(--panel-inset);
+      border: var(--border-w) solid var(--border-color);
+      color: var(--text-main);
+      width: 32px; height: 32px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 0.9rem;
+      transition: all 0.15s;
     }
+    .icon-btn:hover { border-color: var(--accent-1); color: var(--accent-1); }
 
     .xp-wrap { display: flex; flex-direction: column; gap: 5px; }
     .xp-meta {
       display: flex; justify-content: space-between;
-      font-size: 0.76rem; color: var(--text-muted); font-family: var(--font-mono);
+      font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);
     }
     .xp-track {
       width: 100%; height: 9px;
@@ -402,12 +417,12 @@
     }
 
     /* =========================================================================
-       5. 5 SEKMELİ NAVİGASYON
+       5. 7 SEKMELİ NAVİGASYON
        ========================================================================= */
     .pedal-nav {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 7px;
       margin-bottom: 14px;
     }
 
@@ -416,30 +431,29 @@
       border: var(--border-w) solid var(--border-color);
       color: var(--text-muted);
       border-radius: var(--radius-md);
-      padding: 11px 6px;
+      padding: 10px 4px;
       cursor: pointer;
       font-family: var(--font-sans);
-      font-size: 0.8rem;
+      font-size: 0.74rem;
       font-weight: 800;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 4px;
       transition: all 0.18s;
-      position: relative;
       box-shadow: var(--shadow-panel);
       text-align: center;
     }
-    .nav-btn .nav-icon { font-size: 1.2rem; }
+    .nav-btn .nav-icon { font-size: 1.18rem; }
     .nav-btn .nav-led {
-      width: 22px; height: 3px; border-radius: 99px;
+      width: 20px; height: 3px; border-radius: 99px;
       background: var(--border-color); transition: all 0.2s;
     }
     .nav-btn:hover { border-color: var(--border-strong); color: var(--text-main); }
     .nav-btn.active { border-color: var(--accent-1); color: var(--text-main); box-shadow: var(--glow-1); }
     .nav-btn.active .nav-led { background: var(--accent-1); box-shadow: var(--glow-1); }
 
-    @media (max-width: 700px) {
+    @media (max-width: 860px) {
       .pedal-nav {
         display: flex;
         overflow-x: auto;
@@ -447,11 +461,11 @@
         scrollbar-width: none;
       }
       .pedal-nav::-webkit-scrollbar { display: none; }
-      .nav-btn { min-width: 112px; flex-shrink: 0; padding: 10px 8px; }
+      .nav-btn { min-width: 108px; flex-shrink: 0; padding: 10px 8px; }
     }
 
     /* =========================================================================
-       6. MİNİ AMFİ ÇUBUĞU (SEKMELER 2 & 3'TE AKTİF)
+       6. MİNİ AMFİ ÇUBUĞU (SEKMELER 3 & 4'TE AKTİF)
        ========================================================================= */
     .mini-amp-bar {
       display: none;
@@ -465,41 +479,21 @@
     .mini-amp-bar.visible { display: block; animation: fadeSlide 0.2s ease; }
 
     .amp-bar-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
-
-    .amp-sliders {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-    }
-
+    .amp-sliders { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
     .amp-slider-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--text-muted);
+      display: flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 800; color: var(--text-muted);
     }
     .amp-slider-item input[type="range"] { width: 90px; }
-
     .amp-tooltip {
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border-color);
-      font-size: 0.78rem;
-      color: var(--text-muted);
+      margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border-color);
+      font-size: 0.78rem; color: var(--text-muted);
     }
     .amp-tooltip strong { color: var(--accent-1); }
 
     /* =========================================================================
-       7. ORTAK KARTLAR, BUTONLAR VE İPUCU KUTULARI
+       7. ORTAK KARTLAR, BUTONLAR, İPUCU KUTULARI & MODALLAR
        ========================================================================= */
     .module-section { display: none; animation: fadeSlide 0.22s ease; }
     .module-section.active { display: block; }
@@ -519,21 +513,13 @@
     }
 
     .card-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 14px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 14px;
     }
-
     .card-title {
       font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      font-size: 1.15rem; font-weight: 800;
+      display: flex; align-items: center; gap: 8px;
     }
 
     .btn {
@@ -546,58 +532,41 @@
       padding: 9px 15px;
       cursor: pointer;
       transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      font-size: 0.85rem;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      font-size: 0.84rem;
     }
-    .btn:hover { border-color: var(--accent-1); }
-    .btn:active { transform: scale(0.97); }
+    .btn:hover:not(:disabled) { border-color: var(--accent-1); }
+    .btn:active:not(:disabled) { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.48; cursor: not-allowed; }
     .btn-primary {
-      background: var(--btn-primary-bg);
-      border-color: var(--accent-1);
-      color: var(--btn-primary-text);
-      box-shadow: var(--glow-1);
+      background: var(--btn-primary-bg); border-color: var(--accent-1);
+      color: var(--btn-primary-text); box-shadow: var(--glow-1);
     }
     .btn-accent {
-      background: var(--btn-accent-bg);
-      border-color: var(--accent-2);
-      color: var(--btn-accent-text);
-      box-shadow: var(--glow-2);
+      background: var(--btn-accent-bg); border-color: var(--accent-2);
+      color: var(--btn-accent-text); box-shadow: var(--glow-2);
     }
     .btn-success {
-      background: var(--accent-3);
-      border-color: var(--accent-3);
-      color: #041a0d;
-      box-shadow: var(--glow-3);
+      background: var(--accent-3); border-color: var(--accent-3);
+      color: #041a0d; box-shadow: var(--glow-3);
     }
-    .btn-sm { padding: 6px 11px; font-size: 0.78rem; }
+    .btn-sm { padding: 6px 11px; font-size: 0.77rem; }
 
     .segmented {
       display: inline-flex;
       background: var(--panel-inset);
       border: var(--border-w) solid var(--border-color);
       border-radius: var(--radius-sm);
-      padding: 3px;
-      gap: 3px;
-      flex-wrap: wrap;
+      padding: 3px; gap: 3px; flex-wrap: wrap;
     }
     .seg-btn {
-      background: transparent;
-      border: none;
-      color: var(--text-muted);
-      font-family: var(--font-sans);
-      font-weight: 800;
-      font-size: 0.78rem;
-      padding: 6px 11px;
-      border-radius: calc(var(--radius-sm) - 2px);
-      cursor: pointer;
-      transition: all 0.16s;
+      background: transparent; border: none; color: var(--text-muted);
+      font-family: var(--font-sans); font-weight: 800; font-size: 0.77rem;
+      padding: 6px 10px; border-radius: calc(var(--radius-sm) - 2px);
+      cursor: pointer; transition: all 0.16s;
     }
     .seg-btn.active {
-      background: var(--card-bg);
-      color: var(--accent-1);
+      background: var(--card-bg); color: var(--accent-1);
       box-shadow: inset 0 0 0 1px var(--accent-1);
     }
 
@@ -609,22 +578,51 @@
       border-left: 4px solid var(--accent-1);
       border-radius: var(--radius-sm);
       padding: 11px 14px;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--text-muted);
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
+      display: flex; align-items: flex-start; gap: 10px;
     }
     .tip-box strong { color: var(--text-main); }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed; inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 9000;
+      align-items: center; justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--panel-bg);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      width: min(100%, 460px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+    }
+    .modal-title { font-family: var(--font-display); font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; }
+    .modal-input {
+      width: 100%;
+      background: var(--panel-inset);
+      border: 1.5px solid var(--border-strong);
+      color: var(--text-main);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      margin: 8px 0 14px;
+      outline: none;
+    }
+    .modal-input:focus { border-color: var(--accent-1); }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
 
     /* =========================================================================
        8. SEKME 1: AKORT PEDALI
        ========================================================================= */
-    .tuner-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 16px;
-    }
+    .tuner-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; }
     @media (max-width: 780px) { .tuner-grid { grid-template-columns: 1fr; } }
 
     .tuner-screen {
@@ -632,10 +630,7 @@
       border: 2px solid var(--border-color);
       border-radius: var(--radius-md);
       padding: 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
       min-height: 320px;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
@@ -644,108 +639,60 @@
     .tuner-screen.sharp { border-color: var(--warn-sharp); }
 
     .tuner-tech-bar {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      text-align: center;
+      width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      font-family: var(--font-mono); font-size: 0.75rem; text-align: center;
     }
     .tech-pill {
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      padding: 5px;
-      color: var(--text-muted);
+      background: var(--card-bg); border: 1px solid var(--border-color);
+      border-radius: 6px; padding: 5px; color: var(--text-muted);
     }
     .tech-pill b { color: var(--text-main); display: block; font-size: 0.86rem; }
 
     .gauge-wrap {
-      position: relative;
-      width: 100%;
-      max-width: 300px;
-      height: 132px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-end;
+      position: relative; width: 100%; max-width: 300px; height: 132px;
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
     }
     .gauge-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; }
-    .tuner-note-big {
-      font-family: var(--font-mono);
-      font-size: 3.3rem;
-      font-weight: 800;
-      line-height: 1;
-      z-index: 2;
-    }
+    .tuner-note-big { font-family: var(--font-mono); font-size: 3.3rem; font-weight: 800; line-height: 1; z-index: 2; }
     .tuner-screen.in-tune .tuner-note-big { color: var(--accent-3); text-shadow: var(--glow-3); }
 
     .tuner-guidance {
-      width: 100%;
-      text-align: center;
-      font-size: 1.05rem;
-      font-weight: 900;
-      padding: 11px;
-      border-radius: var(--radius-sm);
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      color: var(--text-muted);
-      margin-top: 8px;
+      width: 100%; text-align: center; font-size: 1.02rem; font-weight: 900;
+      padding: 11px; border-radius: var(--radius-sm);
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      color: var(--text-muted); margin-top: 8px;
     }
     .tuner-guidance.in-tune { color: var(--accent-3); border-color: var(--accent-3); box-shadow: var(--glow-3); }
     .tuner-guidance.flat { color: var(--warn-flat); border-color: var(--warn-flat); }
     .tuner-guidance.sharp { color: var(--warn-sharp); border-color: var(--warn-sharp); }
 
     .mic-error-box {
-      display: none;
-      margin-top: 8px;
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: var(--radius-sm);
-      background: rgba(255, 42, 95, 0.14);
-      border: 1px solid var(--warn-sharp);
-      font-size: 0.8rem;
+      display: none; margin-top: 8px; width: 100%; padding: 10px 12px;
+      border-radius: var(--radius-sm); background: rgba(255, 42, 95, 0.14);
+      border: 1px solid var(--warn-sharp); font-size: 0.8rem;
     }
 
     .headstock-box {
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 14px;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
     }
     .headstock-grid {
-      display: grid;
-      grid-template-columns: 1fr 68px 1fr;
-      gap: 8px;
-      align-items: center;
-      width: 100%;
-      max-width: 290px;
-      margin: 10px auto;
+      display: grid; grid-template-columns: 1fr 68px 1fr; gap: 8px;
+      align-items: center; width: 100%; max-width: 290px; margin: 10px auto;
     }
     .peg-col { display: flex; flex-direction: column; gap: 9px; }
     .headstock-neck {
-      height: 188px;
-      background: var(--panel-inset);
-      border: 2px solid var(--border-strong);
+      height: 188px; background: var(--panel-inset); border: 2px solid var(--border-strong);
       border-radius: 16px 16px 6px 6px;
       display: flex; flex-direction: column; justify-content: space-around; padding: 12px 8px;
     }
     .post-pair { display: flex; justify-content: space-between; }
     .post-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--border-strong); }
     .peg-btn {
-      background: var(--panel-inset);
-      border: var(--border-w) solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      padding: 7px 5px;
-      color: var(--text-main);
-      cursor: pointer;
-      display: flex; flex-direction: column; align-items: center;
-      transition: all 0.15s;
+      background: var(--panel-inset); border: var(--border-w) solid var(--border-strong);
+      border-radius: var(--radius-sm); padding: 7px 5px; color: var(--text-main);
+      cursor: pointer; display: flex; flex-direction: column; align-items: center; transition: all 0.15s;
     }
     .peg-btn:hover { border-color: var(--accent-1); }
     .peg-btn.detected { border-color: var(--accent-3); box-shadow: var(--glow-3); }
@@ -754,193 +701,136 @@
     .peg-sub { font-size: 0.66rem; color: var(--text-muted); }
 
     /* =========================================================================
-       9. SEKME 2: İLK RİFFLER (CANLI TAB + KLAVYE)
+       9. SEKME 2: NOTA AVI (MİKROFONLU ARCADE MİNİ OYUN)
        ========================================================================= */
-    .riff-selector {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 10px;
-      margin-bottom: 16px;
+    .hunt-hud {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px;
+    }
+    @media (max-width: 620px) { .hunt-hud { grid-template-columns: repeat(2, 1fr); } }
+    .hud-box {
+      background: var(--panel-inset); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 10px; text-align: center;
+    }
+    .hud-lbl { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: var(--text-muted); }
+    .hud-val { font-family: var(--font-mono); font-size: 1.45rem; font-weight: 900; color: var(--accent-1); }
+    .hud-val.combo { color: var(--accent-2); }
+    .hud-val.time { color: var(--warn-flat); }
+
+    .hunt-stage {
+      background: var(--panel-inset);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 20px 16px;
+      text-align: center;
+      transition: all 0.18s;
+      margin-bottom: 14px;
+    }
+    .hunt-stage.hit-flash {
+      border-color: var(--accent-3);
+      box-shadow: var(--glow-3), inset 0 0 36px rgba(0, 255, 136, 0.2);
+    }
+    .hunt-target-text {
+      font-family: var(--font-display);
+      font-size: 1.35rem; font-weight: 900; color: var(--text-main); margin-bottom: 4px;
+    }
+    .hunt-target-note {
+      font-family: var(--font-mono); font-size: 2.3rem; font-weight: 900;
+      color: var(--accent-1); text-shadow: var(--glow-1); margin-bottom: 12px;
+    }
+    .hunt-mic-feedback {
+      display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px;
+      margin-top: 12px; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted);
+    }
+    .prox-bar-wrap {
+      width: 180px; height: 10px; background: var(--card-bg);
+      border-radius: 99px; border: 1px solid var(--border-color); overflow: hidden;
+    }
+    .prox-bar-fill {
+      height: 100%; width: 0%; background: var(--accent-3); transition: width 0.08s;
     }
 
+    /* =========================================================================
+       10. SEKME 3: İLK RİFFLER & CANLI KLAVYE
+       ========================================================================= */
+    .riff-selector {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 10px; margin-bottom: 16px;
+    }
     .riff-pill-card {
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 11px 12px;
-      cursor: pointer;
-      text-align: left;
-      transition: all 0.18s;
-      color: var(--text-main);
-      font-family: var(--font-sans);
-      position: relative;
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 11px 12px; cursor: pointer;
+      text-align: left; transition: all 0.18s; color: var(--text-main);
+      font-family: var(--font-sans); position: relative;
     }
     .riff-pill-card:hover { border-color: var(--border-strong); }
     .riff-pill-card.active { border-color: var(--accent-1); box-shadow: var(--glow-1); background: var(--panel-inset); }
     .riff-pill-title { font-weight: 800; font-size: 0.88rem; margin-bottom: 2px; }
     .riff-pill-meta { font-size: 0.72rem; color: var(--text-muted); display: flex; justify-content: space-between; }
-    .riff-learned-tag {
-      position: absolute; top: 8px; right: 8px;
-      font-size: 0.68rem; font-weight: 800; color: var(--accent-3);
-    }
+    .riff-learned-tag { position: absolute; top: 8px; right: 8px; font-size: 0.68rem; font-weight: 800; color: var(--accent-3); }
 
     .riff-player-box {
-      background: var(--panel-inset);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 16px;
+      background: var(--panel-inset); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 16px;
     }
-
     .riff-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin: 12px 0;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 12px 0;
     }
-
-    /* Canlı TAB Şeridi */
     .live-tab-wrap {
-      overflow-x: auto;
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      margin-bottom: 14px;
+      overflow-x: auto; background: var(--card-bg); border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm); padding: 12px; margin-bottom: 14px;
     }
-
-    .live-tab-grid {
-      display: flex;
-      gap: 4px;
-      min-width: max-content;
-    }
-
+    .live-tab-grid { display: flex; gap: 4px; min-width: max-content; }
     .tab-labels-col, .tab-step-col {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      font-weight: 800;
+      display: flex; flex-direction: column; gap: 4px;
+      font-family: var(--font-mono); font-size: 0.76rem; font-weight: 800;
     }
-
-    .tab-labels-col {
-      padding-right: 8px;
-      border-right: 2px solid var(--border-strong);
-      color: var(--text-muted);
-    }
-
-    .tab-step-col {
-      min-width: 28px;
-      text-align: center;
-      border-radius: 4px;
-      padding: 2px 3px;
-      transition: background 0.1s;
-    }
-    .tab-step-col.active-step {
-      background: rgba(0, 240, 255, 0.16);
-      box-shadow: inset 0 0 0 1px var(--accent-1);
-    }
-
+    .tab-labels-col { padding-right: 8px; border-right: 2px solid var(--border-strong); color: var(--text-muted); }
+    .tab-step-col { min-width: 28px; text-align: center; border-radius: 4px; padding: 2px 3px; transition: background 0.1s; }
+    .tab-step-col.active-step { background: rgba(0, 240, 255, 0.16); box-shadow: inset 0 0 0 1px var(--accent-1); }
     .tab-cell { height: 20px; line-height: 20px; color: var(--text-dim); }
     .tab-cell.has-note { color: var(--accent-3); font-weight: 900; }
-    .tab-step-col.active-step .tab-cell.has-note {
-      color: var(--accent-2);
-      transform: scale(1.2);
-      text-shadow: var(--glow-2);
-    }
+    .tab-step-col.active-step .tab-cell.has-note { color: var(--accent-2); transform: scale(1.2); text-shadow: var(--glow-2); }
 
-    /* Canlı Mini Klavye (Fretboard) */
     .mini-fretboard-wrap {
-      overflow-x: auto;
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-sm);
-      padding: 10px;
+      overflow-x: auto; background: var(--card-bg); border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm); padding: 10px;
     }
 
     /* =========================================================================
-       10. SEKME 3: AKORLAR & POWER CHORD
+       11. SEKME 4: AKORLAR
        ========================================================================= */
-    .chord-workspace {
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 16px;
-      align-items: start;
-    }
+    .chord-workspace { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 16px; align-items: start; }
     @media (max-width: 760px) { .chord-workspace { grid-template-columns: 1fr; } }
-
-    .chord-btn-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
-      gap: 8px;
-    }
-
+    .chord-btn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
     .chord-select-btn {
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-sm);
-      padding: 11px 6px;
-      color: var(--text-main);
-      font-family: var(--font-mono);
-      font-size: 1rem;
-      font-weight: 800;
-      cursor: pointer;
-      transition: all 0.16s;
-      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-sm); padding: 11px 6px; color: var(--text-main);
+      font-family: var(--font-mono); font-size: 1rem; font-weight: 800; cursor: pointer;
+      transition: all 0.16s; display: flex; flex-direction: column; align-items: center; gap: 2px;
     }
     .chord-select-btn span { font-family: var(--font-sans); font-size: 0.65rem; color: var(--text-muted); font-weight: 600; }
-    .chord-select-btn:hover { border-color: var(--border-strong); }
     .chord-select-btn.active { border-color: var(--accent-2); color: var(--accent-2); box-shadow: var(--glow-2); background: var(--panel-inset); }
-
     .chord-stage {
-      background: var(--panel-inset);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 12px;
+      background: var(--panel-inset); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 18px;
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;
     }
-
     .chord-svg-clickable { cursor: pointer; max-width: 100%; height: auto; }
 
     /* =========================================================================
-       11. SEKME 4: DAVUL, BAS JAM & ÖRÜMCEK EGZERSİZİ
+       12. SEKME 5: DAVUL, ÖRÜMCEK ISINMA & PRATİK SAYACI
        ========================================================================= */
-    .drum-styles {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 8px;
-      margin-bottom: 14px;
-    }
+    .drum-styles { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin-bottom: 14px; }
     .style-btn {
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      color: var(--text-muted);
-      border-radius: var(--radius-sm);
-      padding: 10px 8px;
-      font-weight: 800;
-      font-size: 0.8rem;
-      cursor: pointer;
-      transition: all 0.16s;
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      color: var(--text-muted); border-radius: var(--radius-sm); padding: 10px 8px;
+      font-weight: 800; font-size: 0.8rem; cursor: pointer; transition: all 0.16s;
     }
     .style-btn.active { border-color: var(--accent-2); color: var(--text-main); box-shadow: var(--glow-2); background: var(--panel-inset); }
-
-    .step-leds {
-      display: grid;
-      grid-template-columns: repeat(8, 1fr);
-      gap: 6px;
-      margin: 14px 0;
-    }
+    .step-leds { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; margin: 14px 0; }
     .step-box {
-      background: var(--panel-inset);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-sm);
-      padding: 9px 2px;
+      background: var(--panel-inset); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-sm); padding: 9px 2px;
       display: flex; flex-direction: column; align-items: center; gap: 5px;
     }
     .step-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--border-color); }
@@ -951,199 +841,173 @@
     .step-box.lit-normal .step-dot { background: var(--accent-1); }
 
     .stomp-btn {
-      width: 100%;
-      padding: 15px;
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 900;
-      border-radius: var(--radius-md);
-      border: 2px solid var(--accent-2);
-      background: var(--btn-accent-bg);
-      color: var(--btn-accent-text);
-      cursor: pointer;
-      box-shadow: var(--glow-2);
-      margin-bottom: 14px;
+      width: 100%; padding: 14px; font-family: var(--font-display); font-size: 1.02rem; font-weight: 900;
+      border-radius: var(--radius-md); border: 2px solid var(--accent-2);
+      background: var(--btn-accent-bg); color: var(--btn-accent-text);
+      cursor: pointer; box-shadow: var(--glow-2);
     }
     .stomp-btn.playing { background: var(--warn-sharp); border-color: var(--warn-sharp); color: #fff; }
 
-    /* Örümcek Parmak Isınma */
-    .spider-row {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin: 14px 0;
-    }
+    .warmup-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 16px; }
+    @media (max-width: 780px) { .warmup-grid { grid-template-columns: 1fr; } }
+
+    .spider-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 14px 0; }
     .finger-pad {
-      background: var(--panel-inset);
-      border: 2px solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 14px 8px;
-      text-align: center;
-      transition: all 0.1s;
+      background: var(--panel-inset); border: 2px solid var(--border-color);
+      border-radius: var(--radius-md); padding: 12px 6px; text-align: center; transition: all 0.1s;
     }
-    .finger-pad .f-num { font-family: var(--font-mono); font-size: 1.7rem; font-weight: 900; color: var(--text-muted); }
-    .finger-pad .f-name { font-size: 0.72rem; color: var(--text-dim); font-weight: 700; }
-    .finger-pad.active {
-      border-color: var(--accent-3);
-      box-shadow: var(--glow-3);
-      transform: translateY(-3px);
-    }
+    .finger-pad .f-num { font-family: var(--font-mono); font-size: 1.6rem; font-weight: 900; color: var(--text-muted); }
+    .finger-pad .f-name { font-size: 0.7rem; color: var(--text-dim); font-weight: 700; }
+    .finger-pad.active { border-color: var(--accent-3); box-shadow: var(--glow-3); transform: translateY(-3px); }
     .finger-pad.active .f-num { color: var(--accent-3); }
 
-    /* =========================================================================
-       12. SEKME 5: GÖREVLER, PRATİK SAYACI & REHBER
-       ========================================================================= */
-    .quest-layout {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 16px;
-      margin-bottom: 16px;
+    .timer-display {
+      font-family: var(--font-mono); font-size: 2.6rem; font-weight: 800; text-align: center;
+      color: var(--accent-1); background: var(--panel-inset);
+      border: var(--border-w) solid var(--border-color); border-radius: var(--radius-md);
+      padding: 12px 10px; margin: 10px 0; text-shadow: var(--glow-1);
     }
-    @media (max-width: 780px) { .quest-layout { grid-template-columns: 1fr; } }
 
-    .quest-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 12px; }
+    /* =========================================================================
+       13. SEKME 6: GÖREVLER, ÖDÜL DÜKKANI & PRATİK GEÇMİŞİ
+       ========================================================================= */
+    .quest-list { display: flex; flex-direction: column; gap: 9px; }
     .quest-item {
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 12px 14px;
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       cursor: pointer; transition: all 0.16s;
     }
+    .quest-item:hover { border-color: var(--border-strong); }
     .quest-item.done { border-color: var(--accent-3); }
     .quest-left { display: flex; align-items: center; gap: 10px; }
     .quest-check {
-      width: 22px; height: 22px; border-radius: 6px;
-      border: 2px solid var(--border-strong);
+      width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--border-strong);
       display: flex; align-items: center; justify-content: center;
       font-weight: 900; font-size: 0.85rem; color: #04130a; flex-shrink: 0;
     }
     .quest-item.done .quest-check { background: var(--accent-3); border-color: var(--accent-3); box-shadow: var(--glow-3); }
     .quest-text { font-size: 0.88rem; font-weight: 700; }
     .quest-item.done .quest-text { text-decoration: line-through; color: var(--text-muted); }
+    .cat-tag {
+      font-size: 0.68rem; font-weight: 800; padding: 2px 7px; border-radius: 99px;
+      background: var(--panel-inset); border: 1px solid var(--border-color); color: var(--text-muted);
+      margin-left: 6px;
+    }
     .quest-xp { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 800; color: var(--accent-1); white-space: nowrap; }
 
-    .timer-display {
-      font-family: var(--font-mono);
-      font-size: 2.7rem;
-      font-weight: 800;
-      text-align: center;
-      color: var(--accent-1);
-      background: var(--panel-inset);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 14px 10px;
-      margin: 10px 0;
-      text-shadow: var(--glow-1);
+    .reward-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .reward-card {
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); padding: 15px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
     }
+    .reward-card.claimed { border-color: var(--accent-3); opacity: 0.88; }
+    .reward-prog-track {
+      width: 100%; height: 7px; background: var(--panel-inset);
+      border-radius: 99px; overflow: hidden; border: 1px solid var(--border-color);
+    }
+    .reward-prog-fill { height: 100%; background: linear-gradient(90deg, var(--accent-2), var(--accent-1)); }
 
-    .guide-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-    .guide-card {
-      background: var(--card-bg);
-      border: var(--border-w) solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 14px;
-    }
-    .guide-card h3 {
-      font-size: 0.94rem;
-      font-weight: 800;
-      color: var(--accent-1);
-      margin-bottom: 6px;
-    }
-    .guide-card p { font-size: 0.82rem; color: var(--text-muted); }
-    .guide-mini-tab {
-      margin-top: 8px;
-      background: var(--panel-inset);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      padding: 7px 10px;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--accent-3);
-      white-space: pre;
+    .history-list { display: flex; flex-direction: column; gap: 8px; }
+    .history-row {
+      background: var(--card-bg); border: 1px solid var(--border-color); border-radius: var(--radius-sm);
+      padding: 10px 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 0.82rem;
     }
 
     /* =========================================================================
-       13. TOAST & KONFETİ EFEKTİ
+       14. SEKME 7: YOUTUBE DERS KÖŞESİ & AKORDİYON REHBER
+       ========================================================================= */
+    .lesson-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .lesson-card {
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .video-wrap { position: relative; width: 100%; padding-top: 56.25%; background: #000; }
+    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .lesson-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+
+    .accordion { display: flex; flex-direction: column; gap: 8px; }
+    .acc-item {
+      background: var(--card-bg); border: var(--border-w) solid var(--border-color);
+      border-radius: var(--radius-md); overflow: hidden;
+    }
+    .acc-btn {
+      width: 100%; background: transparent; border: none; color: var(--text-main);
+      padding: 13px 15px; text-align: left; font-family: var(--font-sans);
+      font-size: 0.9rem; font-weight: 800; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .acc-btn:hover { color: var(--accent-1); }
+    .acc-panel {
+      display: none; padding: 0 15px 14px; font-size: 0.84rem; color: var(--text-muted);
+      border-top: 1px solid var(--border-color); padding-top: 10px;
+    }
+    .acc-item.open .acc-panel { display: block; }
+
+    /* =========================================================================
+       15. TOAST BİLDİRİMLERİ
        ========================================================================= */
     .toast-container {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 9999;
-      display: flex; flex-direction: column; gap: 8px;
-      pointer-events: none;
-      width: min(92vw, 420px);
+      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      z-index: 9999; display: flex; flex-direction: column; gap: 8px;
+      pointer-events: none; width: min(92vw, 430px);
     }
     .toast {
-      background: var(--panel-bg);
-      border: 2px solid var(--accent-3);
-      color: var(--text-main);
-      padding: 11px 16px;
-      border-radius: var(--radius-md);
-      font-weight: 800;
-      font-size: 0.88rem;
-      text-align: center;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75), var(--glow-3);
+      background: var(--panel-bg); border: 2px solid var(--accent-3); color: var(--text-main);
+      padding: 11px 16px; border-radius: var(--radius-md); font-weight: 800; font-size: 0.86rem;
+      text-align: center; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75), var(--glow-3);
       animation: toastPop 0.22s ease;
     }
     @keyframes toastPop {
       from { opacity: 0; transform: translateY(14px) scale(0.95); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
-
-    .confetti-piece {
-      position: fixed;
-      width: 9px; height: 9px;
-      z-index: 9998;
-      pointer-events: none;
-      border-radius: 2px;
-    }
   </style>
 </head>
 <body>
+  <canvas id="confettiCanvas"></canvas>
+
   <div class="app-shell">
     <!-- =========================================================
-         ÜST TEMA SEÇİCİ
+         ÜST TEMA SEÇİCİ (5 TEMA)
          ========================================================= -->
     <div class="theme-bar" role="region" aria-label="Tema Seçici">
       <div class="theme-bar-label">🎨 Sahne Teması</div>
       <div class="theme-pills" id="themePills">
         <button class="theme-pill active" data-theme-id="neon"><span class="theme-dot" style="background:#00f0ff;"></span>Neon Pedalboard</button>
-        <button class="theme-pill" data-theme-id="vintage"><span class="theme-dot" style="background:#f5c85b;"></span>Tüplü Amfi</button>
+        <button class="theme-pill" data-theme-id="amp"><span class="theme-dot" style="background:#f5c85b;"></span>Tüplü Amfi</button>
         <button class="theme-pill" data-theme-id="punk"><span class="theme-dot" style="background:#eaff00; border:1px solid #ff2233;"></span>Garaj Punk</button>
-        <button class="theme-pill" data-theme-id="synthwave"><span class="theme-dot" style="background:#ff2e93;"></span>80'ler Synthwave</button>
+        <button class="theme-pill" data-theme-id="synth"><span class="theme-dot" style="background:#ff2e93;"></span>80'ler Synthwave</button>
         <button class="theme-pill" data-theme-id="studio"><span class="theme-dot" style="background:#38bdf8;"></span>Stüdyo Pro</button>
       </div>
     </div>
 
     <!-- =========================================================
-         HEADER: RIFF LAB, SAHNE ADI, SERİ & XP
+         HEADER: RIFF LAB, SAHNE ADI, BULUT SENKRONİZASYON & XP
          ========================================================= -->
     <header class="amp-header">
       <div class="header-top">
         <div class="brand-group">
           <div class="amp-logo" aria-hidden="true">⚡</div>
           <div>
-            <div class="brand-sub">RIFF LAB • Elektro Gitar İstasyonu</div>
+            <div class="brand-sub">RIFF LAB • Elektro Gitar Başlangıç İstasyonu</div>
             <div id="stageNameWrap">
               <button class="stage-name-btn" id="editStageNameBtn" title="Sahne adını değiştirmek için tıkla">
                 <span id="stageNameText">Genç Gitarist</span>
-                <span style="font-size:0.76rem; opacity:0.6;">✏️</span>
+                <span style="font-size:0.75rem; opacity:0.6;">✏️</span>
               </button>
             </div>
           </div>
         </div>
 
         <div class="badges-row">
-          <div class="stat-pill streak-pill" title="Günlük Seri">🔥 <span id="streakText">1 Gün</span></div>
-          <div class="stat-pill" title="Toplam Pratik">⏱️ <span id="totalMinText">0 dk</span></div>
+          <div class="stat-pill streak-pill" title="Gün Serisi">🔥 <span id="streakText">0 Gün</span></div>
           <div class="stat-pill rank-pill">🏆 <span id="rankBadgeText">Oda Çaylağı</span></div>
+          <button class="stat-pill sync-pill" id="syncStatusPill" title="Google Sheets ile şimdi eşitle">🔄 Eşitleniyor...</button>
+          <button class="icon-btn" id="manualRefreshBtn" title="Buluttan Yenile">↻</button>
+          <button class="icon-btn" id="openSettingsBtn" title="Bulut API Ayarları">⚙️</button>
         </div>
       </div>
 
@@ -1157,18 +1021,20 @@
     </header>
 
     <!-- =========================================================
-         5 SEKMELİ NAVİGASYON
+         7 SEKMELİ NAVİGASYON
          ========================================================= -->
     <nav class="pedal-nav" aria-label="Modüller">
-      <button class="nav-btn active" data-tab="tuner"><span class="nav-icon">🎛️</span><span>Akort Pedalı</span><span class="nav-led"></span></button>
-      <button class="nav-btn" data-tab="riffs"><span class="nav-icon">🔥</span><span>İlk Riffler</span><span class="nav-led"></span></button>
-      <button class="nav-btn" data-tab="chords"><span class="nav-icon">🎸</span><span>Akorlar & Power</span><span class="nav-led"></span></button>
-      <button class="nav-btn" data-tab="drums"><span class="nav-icon">🥁</span><span>Davul & Jam</span><span class="nav-led"></span></button>
-      <button class="nav-btn" data-tab="quests"><span class="nav-icon">🏆</span><span>Görevler & Rehber</span><span class="nav-led"></span></button>
+      <button class="nav-btn active" data-tab="tuner"><span class="nav-icon">🎚️</span><span>Akort Pedalı</span><span class="nav-led"></span></button>
+      <button class="nav-btn" data-tab="hunt"><span class="nav-icon">🎯</span><span>Nota Avı</span><span class="nav-led"></span></button>
+      <button class="nav-btn" data-tab="riffs"><span class="nav-icon">🎸</span><span>İlk Riffler</span><span class="nav-led"></span></button>
+      <button class="nav-btn" data-tab="chords"><span class="nav-icon">🤘</span><span>Akorlar</span><span class="nav-led"></span></button>
+      <button class="nav-btn" data-tab="drums"><span class="nav-icon">🥁</span><span>Davul & Isınma</span><span class="nav-led"></span></button>
+      <button class="nav-btn" data-tab="quests"><span class="nav-icon">🏆</span><span>Görev & Ödül</span><span class="nav-led"></span></button>
+      <button class="nav-btn" data-tab="lessons"><span class="nav-icon">🎬</span><span>Ders & Rehber</span><span class="nav-led"></span></button>
     </nav>
 
     <!-- =========================================================
-         MİNİ AMFİ ÇUBUĞU (SEKMELER 2 & 3'TE OTOMATİK GÖRÜNÜR)
+         MİNİ AMFİ ÇUBUĞU (İLK RİFFLER & AKORLARDA AÇILIR)
          ========================================================= -->
     <div class="mini-amp-bar" id="miniAmpBar">
       <div class="amp-bar-top">
@@ -1196,9 +1062,9 @@
     <section id="tab-tuner" class="module-section active">
       <div class="pedal-card">
         <div class="card-header">
-          <h2 class="card-title">🎛️ Akort Pedalı</h2>
+          <h2 class="card-title">🎚️ Akort Pedalı</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-            <div class="segmented" role="group" aria-label="Akort Düzeni">
+            <div class="segmented">
               <button class="seg-btn active" id="modeStandardBtn">Standart (E)</button>
               <button class="seg-btn" id="modeDropDBtn">Drop D</button>
             </div>
@@ -1208,7 +1074,7 @@
 
         <div id="dropDInfo" class="tip-box" style="display:none; margin-bottom:14px; border-left-color:var(--accent-2);">
           <span>🤘</span>
-          <div><strong>Drop D Nedir?</strong> Sadece en kalın 6. teli (E) bir tam ses gevşetip <strong>D</strong> yaparsın. Böylece rock/metal Power Chord'larını tek parmakla basabilirsin!</div>
+          <div><strong>Drop D Nedir?</strong> Sadece en kalın 6. teli (E) bir tam ses gevşetip <strong>D</strong> yaparsın. Rock ve metal akorlarını tek parmakla basmanı sağlar!</div>
         </div>
 
         <div class="tuner-grid">
@@ -1222,7 +1088,7 @@
             <div class="gauge-wrap">
               <svg class="gauge-svg" viewBox="0 0 260 130" aria-hidden="true">
                 <path d="M 24 120 A 106 106 0 0 1 236 120" fill="none" stroke="var(--border-color)" stroke-width="10" stroke-linecap="round"/>
-                <path d="M 118 15 A 106 106 0 0 1 142 15" fill="none" stroke="var(--accent-3)" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+                <path d="M 118 15 A 106 106 0 0 1 142 15" fill="none" stroke="var(--accent-3)" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
                 <g id="tunerNeedle" transform="rotate(0 130 120)">
                   <line x1="130" y1="120" x2="130" y2="24" stroke="var(--accent-1)" stroke-width="4" stroke-linecap="round"/>
                   <circle cx="130" cy="120" r="7" fill="var(--accent-1)"/>
@@ -1252,22 +1118,71 @@
             <div style="font-size:0.72rem; color:var(--text-dim); text-align:center;">6. Tel = En Kalın (Üst) • 1. Tel = En İnce (Alt)</div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="tip-box" style="margin-top:14px;">
-          <span>🛡️</span>
-          <div><strong>Tel Koparma Koruması:</strong> Burguyu her zaman ufak hareketlerle çevir. Ekranda <strong>"BİRAZ GEVŞET ▼"</strong> veya çok gergin uyarısı görürsen hemen geri çevir; emin olamadığında sağdaki tel butonuna tıklayıp doğru sesi kulaktan dinle!</div>
+    <!-- =========================================================
+         SEKME 2: NOTA AVI (MİKROFONLU ARCADE MİNİ OYUN)
+         ========================================================= -->
+    <section id="tab-hunt" class="module-section">
+      <div class="pedal-card">
+        <div class="card-header">
+          <h2 class="card-title">🎯 Nota Avı (Mikrofonlu Arcade)</h2>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <div class="segmented" id="huntDiffBtns">
+              <button class="seg-btn active" data-diff="open">Açık Teller</button>
+              <button class="seg-btn" data-diff="easy">İlk 3 Perde</button>
+              <button class="seg-btn" data-diff="mid">Riff Avcısı (0-5)</button>
+            </div>
+            <div class="segmented" id="huntModeBtns">
+              <button class="seg-btn active" data-mode="arcade">⏱️ 60 sn Arcade</button>
+              <button class="seg-btn" data-mode="endless">♾️ Süresiz</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hunt-hud">
+          <div class="hud-box"><div class="hud-lbl">Skor</div><div class="hud-val" id="huntScore">0</div></div>
+          <div class="hud-box"><div class="hud-lbl">Combo</div><div class="hud-val combo" id="huntCombo">x1</div></div>
+          <div class="hud-box"><div class="hud-lbl">Süre</div><div class="hud-val time" id="huntTime">60s</div></div>
+          <div class="hud-box"><div class="hud-lbl">En İyi Skor</div><div class="hud-val" id="huntBest">0</div></div>
+        </div>
+
+        <div class="hunt-stage" id="huntStage">
+          <div class="hunt-target-text" id="huntTargetText">Oyunu Başlat'a bas ve gitarınla notaları avla!</div>
+          <div class="hunt-target-note" id="huntTargetNote">🎸 HAZIR</div>
+
+          <div class="mini-fretboard-wrap" id="huntFretboardWrap" style="margin: 0 auto 12px; max-width: 680px;"></div>
+
+          <div class="hunt-mic-feedback">
+            <span>Duyulan: <strong id="huntHeardNote" style="color:var(--accent-1);">--</strong></span>
+            <div class="prox-bar-wrap"><div class="prox-bar-fill" id="huntProxBar"></div></div>
+            <span id="huntStatusHint">Mikrofon bekleniyor</span>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:12px;">
+          <button class="btn btn-primary" id="huntStartBtn">▶ Oyunu Başlat (Mikrofon)</button>
+          <button class="btn" id="huntListenBtn" disabled>🔊 Sesi Dinle</button>
+          <button class="btn" id="huntSkipBtn" disabled>⏭️ Pas Geç</button>
+          <button class="btn btn-accent" id="huntFinishBtn" style="display:none;">🏁 Bitir & XP Al</button>
+        </div>
+
+        <div id="huntSummaryBox" class="tip-box" style="display:none; border-left-color:var(--accent-3);">
+          <span>🏆</span>
+          <div id="huntSummaryText"></div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SEKME 2: İLK RİFFLER (CANLI TAB + KLAVYE + SLOW-MO)
+         SEKME 3: İLK RİFFLER
          ========================================================= -->
     <section id="tab-riffs" class="module-section">
       <div class="pedal-card">
         <div class="card-header">
-          <h2 class="card-title">🔥 7 Efsane Başlangıç Riffi</h2>
-          <span style="font-size:0.8rem; color:var(--text-muted);">Bir riff seç, yavaşlat ve canlı klavyeden takip et!</span>
+          <h2 class="card-title">🎸 7 Efsane Başlangıç Riffi</h2>
+          <span style="font-size:0.8rem; color:var(--text-muted);">Yavaşlat, dinle ve canlı klavyeden takip et!</span>
         </div>
 
         <div class="riff-selector" id="riffSelector"></div>
@@ -1278,7 +1193,7 @@
               <h3 id="activeRiffTitle" style="font-family:var(--font-display); font-size:1.15rem; font-weight:800;"></h3>
               <div id="activeRiffDesc" style="font-size:0.84rem; color:var(--text-muted); margin-top:2px;"></div>
             </div>
-            <button class="btn btn-sm" id="riffLearnedBtn">☐ Öğrendim! (+50 XP)</button>
+            <button class="btn btn-sm" id="riffLearnedBtn">☐ Öğrendim ✓ (+40 XP)</button>
           </div>
 
           <div class="riff-controls">
@@ -1287,34 +1202,30 @@
               <button class="btn" id="riffLoopBtn">🔁 Tekrar: Kapalı</button>
             </div>
             <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; font-weight:800; color:var(--text-muted);">
-              🐢 Yavaşlatarak Öğren: <span id="riffSpeedVal" style="color:var(--accent-1); font-family:var(--font-mono);">100%</span>
+              🐢 Hız: <span id="riffSpeedVal" style="color:var(--accent-1); font-family:var(--font-mono);">100%</span>
               <input type="range" id="riffSpeedSlider" min="50" max="100" step="5" value="100" style="width:110px;" />
             </label>
           </div>
 
-          <!-- Canlı TAB Şeridi -->
-          <div style="font-size:0.75rem; font-weight:800; color:var(--text-muted); margin-bottom:6px;">📜 CANLI TAB TAKİBİ (Sayılar hangi perdeye basacağını gösterir)</div>
-          <div class="live-tab-wrap">
-            <div class="live-tab-grid" id="liveTabGrid"></div>
-          </div>
+          <div style="font-size:0.75rem; font-weight:800; color:var(--text-muted); margin-bottom:6px;">📜 CANLI TAB TAKİBİ</div>
+          <div class="live-tab-wrap"><div class="live-tab-grid" id="liveTabGrid"></div></div>
 
-          <!-- Canlı Mini Klavye -->
-          <div style="font-size:0.75rem; font-weight:800; color:var(--text-muted); margin-bottom:6px;">🎸 CANLI GİTAR KLAVYESİ (Parlayan noktaya bas!)</div>
+          <div style="font-size:0.75rem; font-weight:800; color:var(--text-muted); margin-bottom:6px;">🎸 CANLI GİTAR KLAVYESİ</div>
           <div class="mini-fretboard-wrap" id="liveFretboardWrap"></div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SEKME 3: AKORLAR & POWER CHORD ATÖLYESİ
+         SEKME 4: AKORLAR
          ========================================================= -->
     <section id="tab-chords" class="module-section">
       <div class="pedal-card">
         <div class="card-header">
-          <h2 class="card-title">🎸 Akorlar & Power Chord Atölyesi</h2>
+          <h2 class="card-title">🤘 Akorlar & Power Chord Atölyesi</h2>
           <div class="segmented" id="chordFilterBtns">
-            <button class="seg-btn active" data-cat="power">⚡ Power Akorlar (2 Parmakla Rock!)</button>
-            <button class="seg-btn" data-cat="basic">🎵 İlk Temel Akorlar</button>
+            <button class="seg-btn active" data-cat="power">⚡ Power Akorlar (5)</button>
+            <button class="seg-btn" data-cat="basic">🎵 Temel Akorlar (6)</button>
           </div>
         </div>
 
@@ -1323,7 +1234,7 @@
             <div class="chord-btn-grid" id="chordBtnGrid"></div>
             <div class="tip-box" style="margin-top:14px;">
               <span>🖐️</span>
-              <div><strong>Parmak Renkleri:</strong> <strong>1</strong> = İşaret, <strong>2</strong> = Orta, <strong>3</strong> = Yüzük. Diyagramdaki herhangi bir tele tek tek tıklayıp sesini duyabilirsin!</div>
+              <div><strong>Parmaklar:</strong> <strong>1</strong> = İşaret, <strong>2</strong> = Orta, <strong>3</strong> = Yüzük. Diyagramdaki herhangi bir tele tıklayıp tek tek sesini duyabilirsin!</div>
             </div>
           </div>
 
@@ -1332,47 +1243,41 @@
               <span id="chordStageName" style="font-family:var(--font-mono); font-size:2rem; font-weight:900; color:var(--accent-2);">E5</span>
               <div id="chordStageSub" style="font-size:0.86rem; color:var(--text-muted);"></div>
             </div>
-
             <div id="chordSvgContainer"></div>
-
-            <button class="btn btn-primary" id="strumChordBtn" style="width:100%; max-width:260px;">🎸 Akoru Tıngırdat (Strum)</button>
-
-            <div class="tip-box" style="width:100%; text-align:left;">
-              <span>💡</span>
-              <div id="chordStageTip"></div>
-            </div>
+            <button class="btn btn-primary" id="strumChordBtn" style="width:100%; max-width:260px;">🎸 Akoru Çal (Strum)</button>
+            <div class="tip-box" style="width:100%; text-align:left;"><span>💡</span><div id="chordStageTip"></div></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SEKME 4: DAVUL KUTUSU, BAS JAM & ÖRÜMCEK ISINMA
+         SEKME 5: DAVUL, ÖRÜMCEK ISINMA & PRATİK SAYACI
          ========================================================= -->
     <section id="tab-drums" class="module-section">
       <div class="pedal-card">
         <div class="card-header">
-          <h2 class="card-title">🥁 Davul Kutusu & Bas Eşliği (Jam)</h2>
+          <h2 class="card-title">🥁 Davul Kutusu & Bas Eşliği</h2>
           <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">🎸 Bas Eşliği:</span>
+            <span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">🎸 Bas:</span>
             <div class="segmented" id="bassJamBtns">
               <button class="seg-btn active" data-bass="off">Kapalı</button>
-              <button class="seg-btn" data-bass="em">Em Rock</button>
-              <button class="seg-btn" data-bass="am">Am Rock</button>
-              <button class="seg-btn" data-bass="e5">E5 Metal</button>
+              <button class="seg-btn" data-bass="em">Em</button>
+              <button class="seg-btn" data-bass="am">Am</button>
+              <button class="seg-btn" data-bass="e5">E5</button>
             </div>
           </div>
         </div>
 
         <div class="drum-styles" id="drumStyleBtns">
           <button class="style-btn active" data-style="rock">🤘 Rock 4/4</button>
-          <button class="style-btn" data-style="metal">⚡ Metal / Hard</button>
-          <button class="style-btn" data-style="punk">🔥 Hızlı Punk</button>
-          <button class="style-btn" data-style="blues">🎷 Blues Shuffle</button>
-          <button class="style-btn" data-style="pop">🎵 Sakin Pop</button>
+          <button class="style-btn" data-style="metal">⚡ Metal</button>
+          <button class="style-btn" data-style="punk">🔥 Punk</button>
+          <button class="style-btn" data-style="blues">🎷 Blues</button>
+          <button class="style-btn" data-style="pop">🎵 Pop</button>
         </div>
 
-        <div class="step-leds" id="stepLeds">
+        <div class="step-leds">
           <div class="step-box" id="step0"><div class="step-dot"></div><div class="step-lbl">1</div></div>
           <div class="step-box" id="step1"><div class="step-dot"></div><div class="step-lbl">&amp;</div></div>
           <div class="step-box" id="step2"><div class="step-dot"></div><div class="step-lbl">2</div></div>
@@ -1386,7 +1291,7 @@
         <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; background:var(--panel-inset); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:14px; margin-bottom:14px;">
           <div style="display:flex; align-items:center; gap:10px;">
             <span style="font-family:var(--font-mono); font-size:1.8rem; font-weight:900; color:var(--accent-1);"><span id="bpmVal">95</span> <small style="font-size:0.8rem; color:var(--text-muted);">BPM</small></span>
-            <button class="btn btn-sm" id="tapTempoBtn">👆 Ritme Dokun (Tap)</button>
+            <button class="btn btn-sm" id="tapTempoBtn">👆 Tap Tempo</button>
           </div>
           <input type="range" id="bpmSlider" min="55" max="160" value="95" style="flex:1; min-width:160px;" />
         </div>
@@ -1394,153 +1299,335 @@
         <button class="stomp-btn" id="drumToggleBtn">▶ DAVULU BAŞLAT</button>
       </div>
 
-      <!-- 1-2-3-4 Örümcek Parmak Isınma Egzersizi -->
-      <div class="pedal-card">
-        <div class="card-header">
-          <h2 class="card-title">🕷️ 1-2-3-4 Örümcek Parmak Isınma Egzersizi</h2>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span style="font-size:0.8rem; font-family:var(--font-mono); color:var(--accent-1);"><span id="spiderBpmVal">75</span> BPM</span>
-            <input type="range" id="spiderBpmSlider" min="45" max="130" value="75" style="width:95px;" />
-            <button class="btn btn-primary btn-sm" id="spiderToggleBtn">▶ Başlat</button>
+      <div class="warmup-grid">
+        <div class="pedal-card" style="margin-bottom:0;">
+          <div class="card-header">
+            <h2 class="card-title">🕷️ 1-2-3-4 Örümcek Isınma</h2>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span style="font-size:0.8rem; font-family:var(--font-mono); color:var(--accent-1);"><span id="spiderBpmVal">75</span> BPM</span>
+              <input type="range" id="spiderBpmSlider" min="45" max="130" value="75" style="width:85px;" />
+              <button class="btn btn-primary btn-sm" id="spiderToggleBtn">▶ Başlat</button>
+            </div>
           </div>
+          <div class="spider-row">
+            <div class="finger-pad" id="fpad1"><div class="f-num">1</div><div class="f-name">İşaret</div></div>
+            <div class="finger-pad" id="fpad2"><div class="f-num">2</div><div class="f-name">Orta</div></div>
+            <div class="finger-pad" id="fpad3"><div class="f-num">3</div><div class="f-name">Yüzük</div></div>
+            <div class="finger-pad" id="fpad4"><div class="f-num">4</div><div class="f-name">Serçe</div></div>
+          </div>
+          <div class="tip-box"><span>💪</span><div>En kalın 6. telde 1-2-3-4. perdelere sırayla bas, sonra bir alt tele geç. Günde 3 dakika parmakları roket gibi hızlandırır!</div></div>
         </div>
 
-        <div class="spider-row">
-          <div class="finger-pad" id="fpad1"><div class="f-num">1</div><div class="f-name">İşaret (1. Perde)</div></div>
-          <div class="finger-pad" id="fpad2"><div class="f-num">2</div><div class="f-name">Orta (2. Perde)</div></div>
-          <div class="finger-pad" id="fpad3"><div class="f-num">3</div><div class="f-name">Yüzük (3. Perde)</div></div>
-          <div class="finger-pad" id="fpad4"><div class="f-num">4</div><div class="f-name">Serçe (4. Perde)</div></div>
-        </div>
-
-        <div class="tip-box">
-          <span>💪</span>
-          <div><strong>Nasıl Yapılır?</strong> En kalın 6. telde 1-2-3-4. perdelere sırayla bas, sonra 5. tele geç! Her gün 3 dakika yapmak parmaklarını inanılmaz hızlandırır.</div>
+        <div class="pedal-card" style="margin-bottom:0;">
+          <div class="card-header" style="margin-bottom:8px;">
+            <h2 class="card-title">⏱️ Pratik Sayacı</h2>
+          </div>
+          <div style="display:flex; gap:6px; justify-content:center; flex-wrap:wrap;">
+            <button class="btn btn-sm" data-preset="5">5 dk</button>
+            <button class="btn btn-sm" data-preset="10">10 dk</button>
+            <button class="btn btn-sm" data-preset="15">15 dk</button>
+            <button class="btn btn-sm" data-preset="20">20 dk</button>
+          </div>
+          <div class="timer-display" id="timerDisplay">05:00</div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-primary" id="timerStartBtn" style="flex:1;">▶ Başlat</button>
+            <button class="btn btn-success" id="timerCompleteBtn" title="Şimdi tamamla ve kaydet">✓ Bitir</button>
+            <button class="btn" id="timerResetBtn">↺</button>
+          </div>
+          <div style="font-size:0.74rem; color:var(--text-muted); text-align:center; margin-top:8px;">Tamamlayınca XP kazanır ve Google Sheets'e kaydedilir!</div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SEKME 5: GÖREVLER, PRATİK SAYACI & GİTARCI REHBERİ
+         SEKME 6: GÖREVLER, ÖDÜL DÜKKANI & PRATİK GEÇMİŞİ
          ========================================================= -->
     <section id="tab-quests" class="module-section">
-      <div class="quest-layout">
-        <div class="pedal-card" style="margin-bottom:0;">
-          <div class="card-header">
-            <h2 class="card-title">✅ Günün Görevleri</h2>
-            <button class="btn btn-sm" id="resetQuestsBtn">🔄 Sıfırla</button>
-          </div>
-          <div class="quest-list" id="questList"></div>
-        </div>
-
-        <div class="pedal-card" style="margin-bottom:0;">
-          <div class="card-header" style="margin-bottom:6px;">
-            <h2 class="card-title">⏱️ Pratik Kronometresi</h2>
-          </div>
-          <div style="display:flex; gap:6px; justify-content:center; margin-bottom:8px;">
-            <button class="btn btn-sm" data-preset="5">5 dk</button>
-            <button class="btn btn-sm" data-preset="10">10 dk</button>
-            <button class="btn btn-sm" data-preset="15">15 dk</button>
-          </div>
-          <div class="timer-display" id="timerDisplay">05:00</div>
-          <div style="display:flex; gap:8px;">
-            <button class="btn btn-primary" id="timerStartBtn" style="flex:1;">▶ Başlat</button>
-            <button class="btn" id="timerResetBtn">↺ Sıfırla</button>
-          </div>
-          <div style="font-size:0.76rem; color:var(--text-muted); text-align:center; margin-top:8px;">Süre bitince otomatik <strong>+40 XP</strong> kazanırsın!</div>
-        </div>
-      </div>
-
-      <!-- Yeni Başlayanlar İçin Mini Sözlük & İpuçları -->
       <div class="pedal-card">
         <div class="card-header">
-          <h2 class="card-title">📖 Yeni Başlayanlar İçin Mini Gitar Rehberi</h2>
+          <h2 class="card-title">✅ Haftalık Görevler</h2>
+          <span style="font-size:0.78rem; color:var(--text-muted);">Google Sheets ile canlı senkronize</span>
         </div>
-        <div class="guide-grid">
-          <div class="guide-card">
-            <h3>📜 TAB Nasıl Okunur?</h3>
-            <p>6 çizgi gitarın 6 telini gösterir (en alt çizgi en kalın teldir). Üzerindeki sayılar hangi perdeye basacağını söyler. <strong>0</strong> = boş tel!</p>
-            <div class="guide-mini-tab">E|--0--3--5--| (6. telde boş, 3 ve 5. perde)</div>
+        <div class="quest-list" id="questList"></div>
+      </div>
+
+      <div class="pedal-card">
+        <div class="card-header">
+          <h2 class="card-title">🎁 Ödül Dükkanı (Loot Shop)</h2>
+          <span style="font-size:0.82rem; font-family:var(--font-mono); color:var(--accent-1);">Bakiye: <strong id="shopXpBalance">0 XP</strong></span>
+        </div>
+        <div class="reward-grid" id="rewardGrid"></div>
+      </div>
+
+      <div class="pedal-card">
+        <div class="card-header">
+          <h2 class="card-title">📊 Son Pratik Geçmişi</h2>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEKME 7: YOUTUBE DERS KÖŞESİ & MİNİ REHBER
+         ========================================================= -->
+    <section id="tab-lessons" class="module-section">
+      <div class="pedal-card">
+        <div class="card-header">
+          <h2 class="card-title">🎬 YouTube Ders Köşesi</h2>
+          <span style="font-size:0.78rem; color:var(--text-muted);">Dikkat dağıtmayan gömülü oynatıcı</span>
+        </div>
+        <div id="lessonContainer"></div>
+      </div>
+
+      <div class="pedal-card">
+        <div class="card-header">
+          <h2 class="card-title">📖 Yeni Başlayanlar Mini Rehberi</h2>
+        </div>
+        <div class="accordion" id="guideAccordion">
+          <div class="acc-item open">
+            <button class="acc-btn"><span>🩹 Parmak uçlarım acıyor, bu normal mi?</span><span>▼</span></button>
+            <div class="acc-panel"><strong>Kesinlikle normal!</strong> İlk 2-3 hafta her gitaristin parmak uçları acır. Günde 10-15 dakika düzenli çalışırsan parmak uçların hafifçe sertleşir (nasır tutar) ve acı tamamen biter.</div>
           </div>
-          <div class="guide-card">
-            <h3>🩹 Parmak Uçlarım Acıyor, Normal mi?</h3>
-            <p><strong>Kesinlikle normal!</strong> İlk 2-3 hafta her gitaristin parmak uçları acır. Kısa kısa (günde 10-15 dk) çalış; parmak uçların hafifçe sertleşince (nasır tutunca) acı tamamen biter.</p>
+          <div class="acc-item">
+            <button class="acc-btn"><span>🔺 Pena nasıl tutulur?</span><span>▼</span></button>
+            <div class="acc-panel">İşaret parmağını hafifçe kıvır, penayı yan tarafına koy ve başparmağınla üstünden kapat. Penayı çok sıkma; elinden düşmeyecek kadar rahat tut.</div>
           </div>
-          <div class="guide-card">
-            <h3>🔺 Pena Nasıl Tutulur?</h3>
-            <p>İşaret parmağını hafifçe kıvır, penayı yan tarafına koy ve başparmağınla üstünden kapat. Çok sıkma, elinden düşmeyecek kadar rahat tut.</p>
+          <div class="acc-item">
+            <button class="acc-btn"><span>📜 TAB nasıl okunur?</span><span>▼</span></button>
+            <div class="acc-panel">6 çizgi gitarın 6 telini gösterir (en alt çizgi en kalın 6. teldir). Üzerindeki sayılar hangi perdeye basacağını söyler. <strong>0</strong> = boş tele vur demektir.</div>
           </div>
-          <div class="guide-card">
-            <h3>⚡ Clean, Overdrive, Distortion Farkı Ne?</h3>
-            <p><strong>Clean:</strong> Temiz, berrak ses. <strong>Overdrive:</strong> Sıcak, hafif kirli rock tonu. <strong>Distortion:</strong> Ağır, güçlü ve agresif metal/punk tonu.</p>
+          <div class="acc-item">
+            <button class="acc-btn"><span>🛡️ Akort yaparken tel koparır mıyım?</span><span>▼</span></button>
+            <div class="acc-panel">Burguyu her zaman ufak hareketlerle çevir. Akort pedalında <strong>"Biraz Gevşet ▼"</strong> uyarısı görürsen hemen geri çevir. Emin olamadığında sağdaki gitar kafasından telin doğru sesini dinle.</div>
           </div>
-          <div class="guide-card">
-            <h3>🤘 Drop D Akort Nedir?</h3>
-            <p>Standart akortta sadece en kalın 6. teli (E) bir ses gevşetip D yapmaktır. Böylece tek parmağını kalın tellere yatırarak dev rock akorları basabilirsin.</p>
+          <div class="acc-item">
+            <button class="acc-btn"><span>🎛️ Amfi ayarları nasıl olmalı?</span><span>▼</span></button>
+            <div class="acc-panel">Başlangıçta amfide <strong>Bass, Middle, Treble</strong> düğmelerini ortada (saat 12 yönünde) tut. Temiz çalışma için Clean, rock riffleri için Gain düğmesini yarıya getirerek Overdrive kullanabilirsin.</div>
           </div>
         </div>
       </div>
     </section>
   </div>
 
+  <!-- AYARLAR MODALI (APPS SCRIPT URL) -->
+  <div class="modal-backdrop" id="settingsModal">
+    <div class="modal-card">
+      <div class="modal-title">⚙️ Google Sheets API Ayarları</div>
+      <div style="font-size:0.82rem; color:var(--text-muted);">Apps Script Web Uygulaması URL'sini buradan görüntüleyebilir veya değiştirebilirsin:</div>
+      <input type="text" class="modal-input" id="apiUrlInput" />
+      <div class="modal-actions">
+        <button class="btn btn-sm" id="resetApiUrlBtn">Varsayılana Dön</button>
+        <button class="btn btn-sm" id="closeSettingsBtn">İptal</button>
+        <button class="btn btn-primary btn-sm" id="saveApiUrlBtn">Kaydet & Eşitle</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ÖDÜL TALEP ONAY MODALI -->
+  <div class="modal-backdrop" id="rewardModal">
+    <div class="modal-card">
+      <div class="modal-title">🎁 Ödülü Talep Et</div>
+      <div id="rewardModalText" style="font-size:0.88rem; color:var(--text-muted); margin-bottom:16px;"></div>
+      <div class="modal-actions">
+        <button class="btn btn-sm" id="cancelRewardBtn">Vazgeç</button>
+        <button class="btn btn-success btn-sm" id="confirmRewardBtn">Evet, Talep Et! 🎉</button>
+      </div>
+    </div>
+  </div>
+
   <div class="toast-container" id="toastContainer"></div>
 
   <script>
     /* =========================================================================
-       1. DURUM YÖNETİMİ, RÜTBELER, SERİ & LOCALSTORAGE
+       1. SABİTLER, VARSAYILAN VERİLER & BULUT SENKRONİZASYON MOTORU
        ========================================================================= */
-    const STORAGE_KEY = 'riff_lab_v3';
+    const DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycbzGqTiQkBvRas573_OnfI7bopOnUr2ECbopy47HqlKPqsekG7LowAbF7E_FDLUQCuaUHA/exec';
+    const STORAGE_KEY = 'riff_lab_cloud_v4';
+    const URL_STORAGE_KEY = 'riff_lab_api_url';
 
     const RANKS = [
       { name: 'Oda Çaylağı', minXp: 0 },
       { name: 'Tel Kaşifi', minXp: 100 },
-      { name: 'Power Chord Ustası', minXp: 250 },
-      { name: 'Riff Avcısı', minXp: 450 },
+      { name: 'Riff Avcısı', minXp: 250 },
+      { name: 'Power Chord Ustası', minXp: 450 },
       { name: 'Garaj Yıldızı', minXp: 750 },
       { name: 'Sahne Efsanesi', minXp: 1100 }
     ];
 
-    const DEFAULT_QUESTS = [
-      { id: 'q1', text: 'Gitarını akort et', xp: 20, done: false },
-      { id: 'q2', text: '5 dk Örümcek egzersizi yap', xp: 25, done: false },
-      { id: 'q3', text: 'Bir riffi %70 hızda dinleyip dene', xp: 30, done: false },
-      { id: 'q4', text: 'Davul açıp 2 Power Chord çal', xp: 30, done: false },
-      { id: 'q5', text: 'YouTube dersinden 1 yeni şey dene', xp: 35, done: false }
+    const FALLBACK_QUESTS = [
+      { ID: 'G1', Gorev: 'Gitarın 6 telini akort et', Kategori: 'Akort', XP: 20, Tamamlandi: false, Aktif: true },
+      { ID: 'G2', Gorev: '5 dakika 1-2-3-4 Örümcek ısınması yap', Kategori: 'Teknik', XP: 30, Tamamlandi: false, Aktif: true },
+      { ID: 'G3', Gorev: 'Smoke on the Water riffini yavaş tempoda çal', Kategori: 'Riff', XP: 40, Tamamlandi: false, Aktif: true },
+      { ID: 'G4', Gorev: 'İlk Power Chord (E5 - G5 - A5) geçişini dene', Kategori: 'Akor', XP: 35, Tamamlandi: false, Aktif: true }
+    ];
+
+    const FALLBACK_REWARDS = [
+      { ID: 'O1', Odul_Adi: 'Yeni Pena Seti', Gerekli_XP: 150, Aciklama: 'Sevdiğin kalınlıkta renkli pena paketi', Durum: 'Mevcut', Talep_Tarihi: '' },
+      { ID: 'O2', Odul_Adi: 'İstediğin Akşam Yemeği', Gerekli_XP: 300, Aciklama: 'Bu akşamın menüsünü sen seçiyorsun', Durum: 'Mevcut', Talep_Tarihi: '' },
+      { ID: 'O3', Odul_Adi: 'Gitar Askısı veya Yeni Tel', Gerekli_XP: 600, Aciklama: 'Sahne tarzı askı ya da yedek elektro tel', Durum: 'Mevcut', Talep_Tarihi: '' }
     ];
 
     function todayStr() { return new Date().toISOString().slice(0, 10); }
+    function getApiUrl() { return localStorage.getItem(URL_STORAGE_KEY) || DEFAULT_API_URL; }
 
-    function loadState() {
-      const today = todayStr();
+    function loadLocalState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
-          const p = JSON.parse(raw);
-          let streak = Number(p.streak) || 1;
-          if (p.lastDate && p.lastDate !== today) {
-            const diffDays = Math.round((new Date(today) - new Date(p.lastDate)) / 86400000);
-            streak = (diffDays === 1) ? streak + 1 : 1;
-          }
+          const parsed = JSON.parse(raw);
           return {
-            theme: p.theme || 'neon',
-            name: p.name || 'Genç Gitarist',
-            xp: Number(p.xp) || 0,
-            streak,
-            lastDate: today,
-            totalMin: Number(p.totalMin) || 0,
-            learnedRiffs: Array.isArray(p.learnedRiffs) ? p.learnedRiffs : [],
-            quests: Array.isArray(p.quests) && p.quests.length === DEFAULT_QUESTS.length
-              ? p.quests : DEFAULT_QUESTS.map(q => ({ ...q }))
+            profil: {
+              sahne_adi: parsed.profil?.sahne_adi || 'Genç Gitarist',
+              xp: Number(parsed.profil?.xp) || 0,
+              seri: Number(parsed.profil?.seri) || 0,
+              son_pratik: parsed.profil?.son_pratik || '',
+              tema: parsed.profil?.tema || 'neon',
+              ogrenilen_riffler: parsed.profil?.ogrenilen_riffler || ''
+            },
+            gorevler: Array.isArray(parsed.gorevler) && parsed.gorevler.length ? parsed.gorevler : FALLBACK_QUESTS,
+            oduller: Array.isArray(parsed.oduller) && parsed.oduller.length ? parsed.oduller : FALLBACK_REWARDS,
+            dersler: Array.isArray(parsed.dersler) ? parsed.dersler : [],
+            pratikGecmisi: Array.isArray(parsed.pratikGecmisi) ? parsed.pratikGecmisi : [],
+            huntBest: Number(parsed.huntBest) || 0
           };
         }
       } catch (e) {}
       return {
-        theme: 'neon', name: 'Genç Gitarist', xp: 0, streak: 1, lastDate: today,
-        totalMin: 0, learnedRiffs: [], quests: DEFAULT_QUESTS.map(q => ({ ...q }))
+        profil: { sahne_adi: 'Genç Gitarist', xp: 0, seri: 0, son_pratik: '', tema: 'neon', ogrenilen_riffler: '' },
+        gorevler: FALLBACK_QUESTS,
+        oduller: FALLBACK_REWARDS,
+        dersler: [],
+        pratikGecmisi: [],
+        huntBest: 0
       };
     }
 
-    let appState = loadState();
-    function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {} }
+    let appState = loadLocalState();
+    function saveLocalState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+    }
+
+    function setSyncUI(status) {
+      const pill = document.getElementById('syncStatusPill');
+      if (status === 'syncing') pill.textContent = '🔄 Eşitleniyor...';
+      else if (status === 'online') pill.textContent = '🟢 Bulut Bağlı';
+      else pill.textContent = '🟠 Çevrimdışı';
+    }
+
+    async function fetchFromCloud(showMsg = false) {
+      setSyncUI('syncing');
+      try {
+        const res = await fetch(getApiUrl(), { method: 'GET' });
+        const data = await res.json();
+        if (data && data.ok) {
+          if (data.profil) {
+            appState.profil = {
+              sahne_adi: data.profil.sahne_adi || appState.profil.sahne_adi,
+              xp: Number(data.profil.xp || 0),
+              seri: Number(data.profil.seri || 0),
+              son_pratik: String(data.profil.son_pratik || ''),
+              tema: ['neon', 'amp', 'punk', 'synth', 'studio'].includes(data.profil.tema) ? data.profil.tema : appState.profil.tema,
+              ogrenilen_riffler: String(data.profil.ogrenilen_riffler || '')
+            };
+          }
+          if (Array.isArray(data.gorevler) && data.gorevler.length) appState.gorevler = data.gorevler;
+          if (Array.isArray(data.oduller) && data.oduller.length) appState.oduller = data.oduller;
+          if (Array.isArray(data.dersler)) appState.dersler = data.dersler;
+          if (Array.isArray(data.pratikGecmisi)) appState.pratikGecmisi = data.pratikGecmisi;
+          saveLocalState();
+          renderAll();
+          setSyncUI('online');
+          if (showMsg) showToast('🟢 Google Sheets ile eşitlendi!');
+        } else {
+          setSyncUI('offline');
+        }
+      } catch (err) {
+        setSyncUI('offline');
+      }
+    }
+
+    async function postToCloud(payload) {
+      setSyncUI('syncing');
+      try {
+        const res = await fetch(getApiUrl(), {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        setSyncUI(data && data.ok ? 'online' : 'offline');
+        return data;
+      } catch (err) {
+        setSyncUI('offline');
+        return { ok: false, hata: 'Bağlantı hatası' };
+      }
+    }
+
+    function updateStreakIfPractice() {
+      const today = todayStr();
+      if (appState.profil.son_pratik !== today) {
+        if (appState.profil.son_pratik) {
+          const diff = Math.round((new Date(today) - new Date(appState.profil.son_pratik)) / 86400000);
+          appState.profil.seri = (diff === 1) ? (appState.profil.seri + 1) : 1;
+        } else {
+          appState.profil.seri = 1;
+        }
+        appState.profil.son_pratik = today;
+      }
+    }
+
+    /* =========================================================================
+       2. KONFETİ (CANVAS) & TOAST BİLDİRİMLERİ
+       ========================================================================= */
+    const confettiCanvas = document.getElementById('confettiCanvas');
+    const cCtx = confettiCanvas.getContext('2d');
+    let confettiParticles = [], confettiRaf = null;
+
+    function resizeConfetti() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfetti);
+    resizeConfetti();
+
+    function launchConfetti() {
+      const colors = ['#00f0ff', '#ff2a85', '#00ff88', '#ffbe0b', '#ffffff', '#9b5de5'];
+      for (let i = 0; i < 65; i++) {
+        confettiParticles.push({
+          x: window.innerWidth * (0.25 + Math.random() * 0.5),
+          y: window.innerHeight * 0.35,
+          vx: (Math.random() - 0.5) * 12,
+          vy: -6 - Math.random() * 10,
+          size: 5 + Math.random() * 6,
+          color: colors[i % colors.length],
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.25,
+          life: 1
+        });
+      }
+      if (!confettiRaf) animateConfetti();
+    }
+
+    function animateConfetti() {
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      confettiParticles = confettiParticles.filter(p => p.life > 0.02);
+      confettiParticles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.32;
+        p.rot += p.vrot;
+        p.life -= 0.014;
+        cCtx.save();
+        cCtx.globalAlpha = Math.max(0, p.life);
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate(p.rot);
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.7);
+        cCtx.restore();
+      });
+      if (confettiParticles.length > 0) confettiRaf = requestAnimationFrame(animateConfetti);
+      else confettiRaf = null;
+    }
 
     function showToast(msg) {
       const box = document.getElementById('toastContainer');
@@ -1553,27 +1640,7 @@
         el.style.transform = 'translateY(8px)';
         el.style.transition = 'all 0.22s ease';
         setTimeout(() => el.remove(), 240);
-      }, 2800);
-    }
-
-    function launchConfetti() {
-      const colors = ['#00f0ff', '#ff2a85', '#00ff88', '#ffbe0b', '#ffffff'];
-      for (let i = 0; i < 26; i++) {
-        const p = document.createElement('div');
-        p.className = 'confetti-piece';
-        p.style.left = (30 + Math.random() * 40) + 'vw';
-        p.style.top = '28vh';
-        p.style.background = colors[i % colors.length];
-        document.body.appendChild(p);
-        const vx = (Math.random() - 0.5) * 260;
-        const vy = -120 - Math.random() * 180;
-        const rot = (Math.random() - 0.5) * 540;
-        p.animate([
-          { transform: 'translate(0,0) rotate(0deg)', opacity: 1 },
-          { transform: `translate(${vx}px, ${vy + 340}px) rotate(${rot}deg)`, opacity: 0 }
-        ], { duration: 900 + Math.random() * 400, easing: 'cubic-bezier(0.2, 0.8, 0.3, 1)' });
-        setTimeout(() => p.remove(), 1350);
-      }
+      }, 2900);
     }
 
     function getRankInfo(xp) {
@@ -1584,33 +1651,44 @@
       return { current, next };
     }
 
-    function awardXp(amount, message) {
-      const prevRank = getRankInfo(appState.xp).current.name;
-      appState.xp = Math.max(0, appState.xp + amount);
-      saveState();
+    function awardXp(amount, message, syncNow = true) {
+      const prevRank = getRankInfo(appState.profil.xp).current.name;
+      appState.profil.xp = Math.max(0, appState.profil.xp + amount);
+      saveLocalState();
       renderProfile();
+      renderRewards();
       if (amount > 0) {
-        const newRank = getRankInfo(appState.xp).current.name;
         launchConfetti();
-        if (newRank !== prevRank) {
-          showToast(`🏆 RÜTBE ATLADIN! Yeni Rütben: ${newRank} 🤘`);
-        } else if (message) {
-          showToast(message);
-        }
+        const newRank = getRankInfo(appState.profil.xp).current.name;
+        if (newRank !== prevRank) showToast(`🏆 RÜTBE ATLADIN! Yeni Rütben: ${newRank} 🤘`);
+        else if (message) showToast(message);
       }
+      if (syncNow) postToCloud({ action: 'sync_profil', profil: appState.profil });
     }
 
+    /* =========================================================================
+       3. PROFİL, TEMA, AYARLAR & SEKME GEÇİŞLERİ
+       ========================================================================= */
+    function applyTheme(id, syncCloud = false) {
+      document.documentElement.setAttribute('data-theme', id);
+      appState.profil.tema = id;
+      saveLocalState();
+      document.querySelectorAll('#themePills .theme-pill').forEach(b => b.classList.toggle('active', b.dataset.themeId === id));
+      if (syncCloud) postToCloud({ action: 'sync_profil', profil: appState.profil });
+    }
+    document.querySelectorAll('#themePills .theme-pill').forEach(b => b.addEventListener('click', () => applyTheme(b.dataset.themeId, true)));
+
     function renderProfile() {
-      const { current, next } = getRankInfo(appState.xp);
-      document.getElementById('stageNameText').textContent = appState.name;
+      const { current, next } = getRankInfo(appState.profil.xp);
+      document.getElementById('stageNameText').textContent = appState.profil.sahne_adi;
       document.getElementById('rankBadgeText').textContent = current.name;
-      document.getElementById('streakText').textContent = `${appState.streak} Gün`;
-      document.getElementById('totalMinText').textContent = `${appState.totalMin} dk`;
-      document.getElementById('xpCurrentLabel').textContent = `${appState.xp} XP`;
+      document.getElementById('streakText').textContent = `${appState.profil.seri} Gün`;
+      document.getElementById('xpCurrentLabel').textContent = `${appState.profil.xp} XP`;
+      document.getElementById('shopXpBalance').textContent = `${appState.profil.xp} XP`;
       const bar = document.getElementById('xpFillBar');
       const nextLbl = document.getElementById('xpNextLabel');
       if (next) {
-        const pct = Math.min(100, Math.max(0, ((appState.xp - current.minXp) / (next.minXp - current.minXp)) * 100));
+        const pct = Math.min(100, Math.max(0, ((appState.profil.xp - current.minXp) / (next.minXp - current.minXp)) * 100));
         bar.style.width = `${pct}%`;
         nextLbl.textContent = `Sonraki: ${next.name} (${next.minXp} XP)`;
       } else {
@@ -1619,24 +1697,20 @@
       }
     }
 
-    // Tema Değiştirme
-    function applyTheme(id) {
-      document.documentElement.setAttribute('data-theme', id);
-      appState.theme = id;
-      saveState();
-      document.querySelectorAll('#themePills .theme-pill').forEach(b => b.classList.toggle('active', b.dataset.themeId === id));
-    }
-    document.querySelectorAll('#themePills .theme-pill').forEach(b => b.addEventListener('click', () => applyTheme(b.dataset.themeId)));
-
     // Sahne Adı Düzenleme
     const stageNameWrap = document.getElementById('stageNameWrap');
     const editStageNameBtn = document.getElementById('editStageNameBtn');
     editStageNameBtn.addEventListener('click', () => {
       const input = document.createElement('input');
-      input.type = 'text'; input.className = 'stage-name-input'; input.value = appState.name; input.maxLength = 22;
+      input.type = 'text'; input.className = 'stage-name-input'; input.value = appState.profil.sahne_adi; input.maxLength = 24;
       const done = () => {
         const v = input.value.trim();
-        if (v) { appState.name = v; saveState(); showToast(`🎸 Sahne adın "${v}" oldu!`); }
+        if (v && v !== appState.profil.sahne_adi) {
+          appState.profil.sahne_adi = v;
+          saveLocalState();
+          postToCloud({ action: 'sync_profil', profil: appState.profil });
+          showToast(`🎸 Sahne adın "${v}" olarak kaydedildi!`);
+        }
         stageNameWrap.innerHTML = ''; stageNameWrap.appendChild(editStageNameBtn); renderProfile();
       };
       input.addEventListener('keydown', e => { if (e.key === 'Enter') done(); if (e.key === 'Escape') { stageNameWrap.innerHTML = ''; stageNameWrap.appendChild(editStageNameBtn); } });
@@ -1644,11 +1718,32 @@
       stageNameWrap.innerHTML = ''; stageNameWrap.appendChild(input); input.focus(); input.select();
     });
 
-    // Sekme Geçişleri & Mini Amfi Görünürlüğü
+    // Bulut Yenile & Ayarlar Modalı
+    document.getElementById('syncStatusPill').addEventListener('click', () => fetchFromCloud(true));
+    document.getElementById('manualRefreshBtn').addEventListener('click', () => fetchFromCloud(true));
+    const settingsModal = document.getElementById('settingsModal');
+    document.getElementById('openSettingsBtn').addEventListener('click', () => {
+      document.getElementById('apiUrlInput').value = getApiUrl();
+      settingsModal.classList.add('open');
+    });
+    document.getElementById('closeSettingsBtn').addEventListener('click', () => settingsModal.classList.remove('open'));
+    document.getElementById('resetApiUrlBtn').addEventListener('click', () => {
+      document.getElementById('apiUrlInput').value = DEFAULT_API_URL;
+    });
+    document.getElementById('saveApiUrlBtn').addEventListener('click', () => {
+      const val = document.getElementById('apiUrlInput').value.trim();
+      if (val) localStorage.setItem(URL_STORAGE_KEY, val);
+      settingsModal.classList.remove('open');
+      fetchFromCloud(true);
+    });
+
+    // Sekme Değiştirme & Mikrofon Çakışmasını Önleme
     const miniAmpBar = document.getElementById('miniAmpBar');
     document.querySelectorAll('.nav-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const tab = btn.dataset.tab;
+        if (tab !== 'tuner' && micMode === 'tuner') stopSharedMic();
+        if (tab !== 'hunt' && micMode === 'hunt') stopHuntGame(false);
         document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         document.querySelectorAll('.module-section').forEach(s => s.classList.remove('active'));
@@ -1658,7 +1753,7 @@
     });
 
     /* =========================================================================
-       2. WEB AUDIO API — ELEKTRO GİTAR AMFİ & SENTEZLEYİCİ MOTORU
+       4. WEB AUDIO API — AMFİ, GİTAR SENTEZLEYİCİ & ORTAK MİKROFON MOTORU
        ========================================================================= */
     let audioCtx = null;
     function getAudioCtx() {
@@ -1676,7 +1771,6 @@
       overdrive: '<strong>Overdrive (Rock):</strong> Sıcak, hafif kirli klasik rock ve blues tonu. Power Chord\'lar ve çoğu riff için harika!',
       metal: '<strong>Metal Distortion:</strong> Yüksek kazançlı, sert ve güçlü metal/punk tonu. Ağır rifflerde harika duyulur!'
     };
-
     document.querySelectorAll('#ampToneBtns .seg-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#ampToneBtns .seg-btn').forEach(b => b.classList.remove('active'));
@@ -1701,23 +1795,17 @@
       const ctx = getAudioCtx();
       const now = startTime || ctx.currentTime;
       const mode = forceClean ? 'clean' : ampState.tone;
-      const vol = (forceClean ? 0.34 : 0.28 * ampState.volume);
+      const vol = forceClean ? 0.34 : 0.28 * ampState.volume;
 
-      const osc1 = ctx.createOscillator();
-      const osc2 = ctx.createOscillator();
-      osc1.type = 'sawtooth';
-      osc2.type = 'triangle';
+      const osc1 = ctx.createOscillator(), osc2 = ctx.createOscillator();
+      osc1.type = 'sawtooth'; osc2.type = 'triangle';
       osc1.frequency.setValueAtTime(freq, now);
-      osc2.frequency.setValueAtTime(freq * 2.002, now); // Hafif harmonik zenginlik
+      osc2.frequency.setValueAtTime(freq * 2.002, now);
 
-      const hGain = ctx.createGain();
-      hGain.gain.setValueAtTime(0.18, now);
-
-      // Kabin simülasyonu (Lowpass)
+      const hGain = ctx.createGain(); hGain.gain.setValueAtTime(0.18, now);
       const cabFilter = ctx.createBiquadFilter();
       cabFilter.type = 'lowpass';
-      const startCut = mode === 'metal' ? 3200 : (mode === 'overdrive' ? 2500 : 1900);
-      cabFilter.frequency.setValueAtTime(startCut, now);
+      cabFilter.frequency.setValueAtTime(mode === 'metal' ? 3200 : (mode === 'overdrive' ? 2500 : 1900), now);
       cabFilter.frequency.exponentialRampToValueAtTime(520, now + duration);
 
       const env = ctx.createGain();
@@ -1725,31 +1813,110 @@
       env.gain.linearRampToValueAtTime(vol, now + 0.012);
       env.gain.exponentialRampToValueAtTime(0.0008, now + duration);
 
-      osc1.connect(cabFilter);
-      osc2.connect(hGain);
-      hGain.connect(cabFilter);
-
+      osc1.connect(cabFilter); osc2.connect(hGain); hGain.connect(cabFilter);
       if (mode !== 'clean') {
         const shaper = ctx.createWaveShaper();
-        const driveAmt = (mode === 'metal' ? 95 : 35) * (0.4 + ampState.gain);
-        shaper.curve = makeDistortionCurve(driveAmt);
+        shaper.curve = makeDistortionCurve((mode === 'metal' ? 95 : 35) * (0.4 + ampState.gain));
         shaper.oversample = '2x';
-        cabFilter.connect(shaper);
-        shaper.connect(env);
+        cabFilter.connect(shaper); shaper.connect(env);
       } else {
         cabFilter.connect(env);
       }
-
       env.connect(ctx.destination);
       osc1.start(now); osc2.start(now);
       osc1.stop(now + duration + 0.05); osc2.stop(now + duration + 0.05);
     }
 
+    function playArcadeChime() {
+      const ctx = getAudioCtx(), now = ctx.currentTime;
+      [587.33, 880, 1174.66].forEach((f, i) => {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'triangle'; o.frequency.setValueAtTime(f, now + i * 0.055);
+        g.gain.setValueAtTime(0.22, now + i * 0.055);
+        g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.055 + 0.22);
+        o.connect(g); g.connect(ctx.destination);
+        o.start(now + i * 0.055); o.stop(now + i * 0.055 + 0.24);
+      });
+    }
+
     const OPEN_STRING_FREQS = { 6: 82.41, 5: 110.00, 4: 146.83, 3: 196.00, 2: 246.94, 1: 329.63 };
+    const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
     function fretFreq(stringNum, fret) { return OPEN_STRING_FREQS[stringNum] * Math.pow(2, fret / 12); }
+    function freqToNoteName(freq) {
+      const midi = Math.round(12 * Math.log2(freq / 440) + 69);
+      return NOTE_NAMES[((midi % 12) + 12) % 12] + (Math.floor(midi / 12) - 1);
+    }
+
+    // Ortak Mikrofon & Otokorelasyon Motoru
+    let micMode = null, sharedStream = null, sharedAnalyser = null, sharedRaf = null;
+
+    function detectPitch(buf, sr) {
+      let size = buf.length, rms = 0;
+      for (let i = 0; i < size; i++) rms += buf[i] * buf[i];
+      if (Math.sqrt(rms / size) < 0.012) return -1;
+
+      let r1 = 0, r2 = size - 1, thres = 0.2;
+      for (let i = 0; i < size / 2; i++) if (Math.abs(buf[i]) < thres) { r1 = i; break; }
+      for (let i = 1; i < size / 2; i++) if (Math.abs(buf[size - i]) < thres) { r2 = size - i; break; }
+
+      const trimmed = buf.slice(r1, r2); size = trimmed.length;
+      if (size < 32) return -1;
+
+      const c = new Float32Array(size);
+      for (let i = 0; i < size; i++) {
+        let sum = 0;
+        for (let j = 0; j < size - i; j++) sum += trimmed[j] * trimmed[j + i];
+        c[i] = sum;
+      }
+      let d = 0; while (d < size - 1 && c[d] > c[d + 1]) d++;
+      let maxVal = -1, maxPos = -1;
+      for (let i = d; i < size; i++) if (c[i] > maxVal) { maxVal = c[i]; maxPos = i; }
+      if (maxPos <= 0) return -1;
+
+      let T0 = maxPos;
+      if (maxPos > 0 && maxPos < size - 1) {
+        const x1 = c[maxPos - 1], x2 = c[maxPos], x3 = c[maxPos + 1];
+        const a = (x1 + x3 - 2 * x2) / 2, b = (x3 - x1) / 2;
+        if (a !== 0) T0 = maxPos - b / (2 * a);
+      }
+      const freq = sr / T0;
+      return (freq >= 60 && freq <= 550) ? freq : -1;
+    }
+
+    async function startSharedMic(mode, onFrame) {
+      stopSharedMic();
+      const ctx = getAudioCtx();
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('NO_MIC');
+      sharedStream = await navigator.mediaDevices.getUserMedia({
+        audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }
+      });
+      const src = ctx.createMediaStreamSource(sharedStream);
+      sharedAnalyser = ctx.createAnalyser();
+      sharedAnalyser.fftSize = 2048;
+      src.connect(sharedAnalyser);
+      micMode = mode;
+      const buf = new Float32Array(sharedAnalyser.fftSize);
+      const loop = () => {
+        if (micMode !== mode || !sharedAnalyser) return;
+        sharedAnalyser.getFloatTimeDomainData(buf);
+        const freq = detectPitch(buf, ctx.sampleRate);
+        onFrame(freq);
+        sharedRaf = requestAnimationFrame(loop);
+      };
+      loop();
+    }
+
+    function stopSharedMic() {
+      micMode = null;
+      if (sharedRaf) { cancelAnimationFrame(sharedRaf); sharedRaf = null; }
+      if (sharedStream) { sharedStream.getTracks().forEach(t => t.stop()); sharedStream = null; }
+      sharedAnalyser = null;
+      document.getElementById('micToggleBtn').textContent = '🎙️ Mikrofonu Aç';
+      document.getElementById('micToggleBtn').className = 'btn btn-primary';
+    }
 
     /* =========================================================================
-       3. SEKME 1: AKORT PEDALI (OTOKORELASYON + GİTAR KAFASI)
+       5. SEKME 1: AKORT PEDALI
        ========================================================================= */
     const TUNINGS = {
       standard: [
@@ -1769,8 +1936,7 @@
         { num: 1, note: 'E4', name: '1. Tel (İnce Mi)', freq: 329.63 }
       ]
     };
-
-    let tuningMode = 'standard', micActive = false, micStream = null, analyser = null, tunerRaf = null, smoothCents = 0;
+    let tuningMode = 'standard', smoothCents = 0;
 
     function renderHeadstock() {
       const list = TUNINGS[tuningMode];
@@ -1779,7 +1945,6 @@
       [2, 1, 0].forEach(i => left.appendChild(makePegBtn(list[i], i)));
       [3, 4, 5].forEach(i => right.appendChild(makePegBtn(list[i], i)));
     }
-
     function makePegBtn(s, idx) {
       const btn = document.createElement('button');
       btn.className = 'peg-btn'; btn.dataset.idx = idx;
@@ -1809,299 +1974,314 @@
       renderHeadstock();
     });
 
-    function detectPitch(buf, sr) {
-      let size = buf.length, rms = 0;
-      for (let i = 0; i < size; i++) rms += buf[i] * buf[i];
-      if (Math.sqrt(rms / size) < 0.012) return -1;
-
-      let r1 = 0, r2 = size - 1, thres = 0.2;
-      for (let i = 0; i < size / 2; i++) if (Math.abs(buf[i]) < thres) { r1 = i; break; }
-      for (let i = 1; i < size / 2; i++) if (Math.abs(buf[size - i]) < thres) { r2 = size - i; break; }
-
-      const trimmed = buf.slice(r1, r2); size = trimmed.length;
-      if (size < 32) return -1;
-
-      const c = new Float32Array(size);
-      for (let i = 0; i < size; i++) {
-        let sum = 0;
-        for (let j = 0; j < size - i; j++) sum += trimmed[j] * trimmed[j + i];
-        c[i] = sum;
-      }
-
-      let d = 0; while (d < size - 1 && c[d] > c[d + 1]) d++;
-      let maxVal = -1, maxPos = -1;
-      for (let i = d; i < size; i++) if (c[i] > maxVal) { maxVal = c[i]; maxPos = i; }
-      if (maxPos <= 0) return -1;
-
-      let T0 = maxPos;
-      if (maxPos > 0 && maxPos < size - 1) {
-        const x1 = c[maxPos - 1], x2 = c[maxPos], x3 = c[maxPos + 1];
-        const a = (x1 + x3 - 2 * x2) / 2, b = (x3 - x1) / 2;
-        if (a !== 0) T0 = maxPos - b / (2 * a);
-      }
-      const freq = sr / T0;
-      return (freq >= 60 && freq <= 450) ? freq : -1;
-    }
-
-    function tunerLoop() {
-      if (!micActive || !analyser) return;
-      const buf = new Float32Array(analyser.fftSize);
-      analyser.getFloatTimeDomainData(buf);
-      const freq = detectPitch(buf, audioCtx.sampleRate);
-
-      if (freq > 0) {
-        const list = TUNINGS[tuningMode];
-        let bestIdx = 0, bestDiff = Infinity;
-        list.forEach((s, i) => {
-          const d = Math.abs(1200 * Math.log2(freq / s.freq));
-          if (d < bestDiff) { bestDiff = d; bestIdx = i; }
-        });
-
-        const target = list[bestIdx];
-        const rawCents = 1200 * Math.log2(freq / target.freq);
-        smoothCents = smoothCents * 0.72 + rawCents * 0.28;
-        const cents = Math.round(smoothCents);
-
-        document.getElementById('noteDisplay').textContent = target.note;
-        document.getElementById('freqNow').textContent = freq.toFixed(1);
-        document.getElementById('freqTarget').textContent = target.freq.toFixed(1);
-        document.getElementById('centsNow').textContent = `${cents > 0 ? '+' : ''}${cents} c`;
-        document.getElementById('stringNameDisplay').textContent = target.name;
-
-        const angle = Math.max(-65, Math.min(65, (cents / 50) * 65));
-        document.getElementById('tunerNeedle').setAttribute('transform', `rotate(${angle} 130 120)`);
-
-        document.querySelectorAll('.peg-btn').forEach(b => b.classList.remove('detected'));
-        const peg = document.querySelector(`.peg-btn[data-idx="${bestIdx}"]`);
-        if (peg) peg.classList.add('detected');
-
-        const screen = document.getElementById('tunerScreen');
-        const guide = document.getElementById('tunerGuidance');
-        screen.classList.remove('in-tune', 'flat', 'sharp');
-        guide.classList.remove('in-tune', 'flat', 'sharp');
-
-        if (Math.abs(cents) <= 5) {
-          screen.classList.add('in-tune'); guide.classList.add('in-tune');
-          guide.textContent = 'TAMAM! ✓';
-        } else if (cents < -5) {
-          screen.classList.add('flat'); guide.classList.add('flat');
-          guide.textContent = cents < -25 ? 'ÇOK GEVŞEK — BİRAZ SIK ▲' : 'BİRAZ SIK ▲';
-        } else {
-          screen.classList.add('sharp'); guide.classList.add('sharp');
-          guide.textContent = cents > 25 ? 'DİKKAT ÇOK GERGİN! GEVŞET ▼' : 'BİRAZ GEVŞET ▼';
-        }
-      }
-      tunerRaf = requestAnimationFrame(tunerLoop);
-    }
-
-    const micToggleBtn = document.getElementById('micToggleBtn');
-    const micErrorBox = document.getElementById('micErrorBox');
-    micToggleBtn.addEventListener('click', async () => {
-      if (micActive) {
-        micActive = false;
-        if (tunerRaf) cancelAnimationFrame(tunerRaf);
-        if (micStream) micStream.getTracks().forEach(t => t.stop());
-        micToggleBtn.textContent = '🎙️ Mikrofonu Aç';
-        micToggleBtn.className = 'btn btn-primary';
+    document.getElementById('micToggleBtn').addEventListener('click', async () => {
+      const errBox = document.getElementById('micErrorBox');
+      errBox.style.display = 'none';
+      if (micMode === 'tuner') {
+        stopSharedMic();
         document.getElementById('tunerGuidance').textContent = 'Mikrofon kapalı';
         return;
       }
-      micErrorBox.style.display = 'none';
       try {
-        const ctx = getAudioCtx();
-        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('NO_MIC');
-        micStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
-        const src = ctx.createMediaStreamSource(micStream);
-        analyser = ctx.createAnalyser(); analyser.fftSize = 2048;
-        src.connect(analyser);
-        micActive = true;
-        micToggleBtn.textContent = '⏹️ Durdur';
-        micToggleBtn.className = 'btn btn-accent';
+        await startSharedMic('tuner', freq => {
+          if (freq <= 0) return;
+          const list = TUNINGS[tuningMode];
+          let bestIdx = 0, bestDiff = Infinity;
+          list.forEach((s, i) => {
+            const d = Math.abs(1200 * Math.log2(freq / s.freq));
+            if (d < bestDiff) { bestDiff = d; bestIdx = i; }
+          });
+          const target = list[bestIdx];
+          const rawCents = 1200 * Math.log2(freq / target.freq);
+          smoothCents = smoothCents * 0.72 + rawCents * 0.28;
+          const cents = Math.round(smoothCents);
+
+          document.getElementById('noteDisplay').textContent = target.note;
+          document.getElementById('freqNow').textContent = freq.toFixed(1);
+          document.getElementById('freqTarget').textContent = target.freq.toFixed(1);
+          document.getElementById('centsNow').textContent = `${cents > 0 ? '+' : ''}${cents} c`;
+          document.getElementById('stringNameDisplay').textContent = target.name;
+          document.getElementById('tunerNeedle').setAttribute('transform', `rotate(${Math.max(-65, Math.min(65, (cents / 50) * 65))} 130 120)`);
+
+          document.querySelectorAll('.peg-btn').forEach(b => b.classList.remove('detected'));
+          const peg = document.querySelector(`.peg-btn[data-idx="${bestIdx}"]`);
+          if (peg) peg.classList.add('detected');
+
+          const screen = document.getElementById('tunerScreen');
+          const guide = document.getElementById('tunerGuidance');
+          screen.classList.remove('in-tune', 'flat', 'sharp');
+          guide.classList.remove('in-tune', 'flat', 'sharp');
+          if (Math.abs(cents) <= 5) {
+            screen.classList.add('in-tune'); guide.classList.add('in-tune');
+            guide.textContent = 'Tamam! Mükemmel ✓';
+          } else if (cents < -5) {
+            screen.classList.add('flat'); guide.classList.add('flat');
+            guide.textContent = 'Biraz Sık ▲';
+          } else {
+            screen.classList.add('sharp'); guide.classList.add('sharp');
+            guide.textContent = 'Biraz Gevşet ▼';
+          }
+        });
+        document.getElementById('micToggleBtn').textContent = '⏹️ Durdur';
+        document.getElementById('micToggleBtn').className = 'btn btn-accent';
         document.getElementById('tunerGuidance').textContent = 'Dinleniyor... Bir tele vur!';
-        tunerLoop();
       } catch (e) {
-        micErrorBox.style.display = 'block';
-        micErrorBox.innerHTML = '<strong>Mikrofon izni alınamadı:</strong> Sayfanın HTTPS (GitHub Pages) üzerinden açıldığından ve tarayıcı izni verdiğinden emin ol. Sağdaki tellere tıklayarak kulaktan da akort edebilirsin!';
+        errBox.style.display = 'block';
+        errBox.innerHTML = '<strong>Mikrofon izni alınamadı:</strong> GitHub Pages (HTTPS) üzerinden açıp mikrofon izni verdiğinden emin ol.';
       }
     });
 
     /* =========================================================================
-       4. SEKME 2: 7 EFSANE BAŞLANGIÇ RİFFİ + CANLI TAB & KLAVYE
+       6. SEKME 2: NOTA AVI (MİKROFONLU ARCADE MİNİ OYUN)
        ========================================================================= */
-    const RIFFS_DATA = [
-      {
-        id: 'smoke', title: 'Smoke on the Water', artist: 'Deep Purple', stars: '★☆☆', tuning: 'Standart',
-        desc: 'Rock tarihinin en meşhur 0-3-5 girişi! Sadece 6. telde (en kalın tel) rahatça çalabilirsin.',
-        bpm: 112,
-        steps: [
-          { s: 6, f: 0, d: 1 }, { s: 6, f: 3, d: 1 }, { s: 6, f: 5, d: 1.5 },
-          { s: 6, f: 0, d: 1 }, { s: 6, f: 3, d: 1 }, { s: 6, f: 6, d: 0.5 }, { s: 6, f: 5, d: 1.5 },
-          { s: 6, f: 0, d: 1 }, { s: 6, f: 3, d: 1 }, { s: 6, f: 5, d: 1 }, { s: 6, f: 3, d: 1 }, { s: 6, f: 0, d: 2 }
-        ]
-      },
-      {
-        id: 'seven', title: 'Seven Nation Army', artist: 'The White Stripes', stars: '★☆☆', tuning: 'Standart',
-        desc: 'Stadyumları inleten dev rock melodisi! Sadece 5. telde (A teli) tek parmakla bile çalınır.',
-        bpm: 120,
-        steps: [
-          { s: 5, f: 7, d: 1.5 }, { s: 5, f: 7, d: 0.5 }, { s: 5, f: 10, d: 0.75 }, { s: 5, f: 7, d: 0.75 },
-          { s: 5, f: 5, d: 0.75 }, { s: 5, f: 3, d: 1.75 }, { s: 5, f: 2, d: 2 }
-        ]
-      },
-      {
-        id: 'come', title: 'Come As You Are', artist: 'Nirvana', stars: '★★☆', tuning: 'Standart',
-        desc: 'Hipnotik grunge yürüyüşü. Clean veya hafif Overdrive tonla harika duyulur!',
-        bpm: 116,
-        steps: [
-          { s: 6, f: 0, d: 0.5 }, { s: 6, f: 0, d: 0.5 }, { s: 6, f: 1, d: 0.5 }, { s: 6, f: 2, d: 1 },
-          { s: 5, f: 0, d: 0.5 }, { s: 6, f: 2, d: 0.5 }, { s: 5, f: 0, d: 0.5 }, { s: 6, f: 2, d: 1 },
-          { s: 6, f: 2, d: 0.5 }, { s: 6, f: 1, d: 0.5 }, { s: 6, f: 0, d: 1 }, { s: 5, f: 2, d: 1 },
-          { s: 6, f: 0, d: 0.5 }, { s: 6, f: 0, d: 0.5 }, { s: 5, f: 2, d: 1.5 }
-        ]
-      },
-      {
-        id: 'iron', title: 'Iron Man', artist: 'Black Sabbath', stars: '★★☆', tuning: 'Standart',
-        desc: 'Ağır metalin doğuşu! Metal Distortion tonunu aç ve 6. telde güçlü vuruşlarla çal.',
-        bpm: 104,
-        steps: [
-          { s: 6, f: 0, d: 1.5 }, { s: 6, f: 3, d: 1.2 }, { s: 6, f: 3, d: 0.6 }, { s: 6, f: 5, d: 0.7 }, { s: 6, f: 5, d: 1.2 },
-          { s: 6, f: 10, d: 0.4 }, { s: 6, f: 9, d: 0.4 }, { s: 6, f: 10, d: 0.4 }, { s: 6, f: 9, d: 0.4 }, { s: 6, f: 10, d: 0.6 },
-          { s: 6, f: 5, d: 1 }, { s: 6, f: 5, d: 0.6 }, { s: 6, f: 7, d: 0.7 }, { s: 6, f: 7, d: 1.5 }
-        ]
-      },
-      {
-        id: 'teen', title: 'Smells Like Teen Spirit', artist: 'Nirvana', stars: '★★☆', tuning: 'Standart',
-        desc: '90\'lar rock efsanesi! Basitleştirilmiş tek tel yürüyüşüyle ritmi hemen yakala.',
-        bpm: 116,
-        steps: [
-          { s: 6, f: 1, d: 0.5 }, { s: 6, f: 1, d: 0.5 }, { s: 6, f: 1, d: 0.75 },
-          { s: 5, f: 1, d: 0.5 }, { s: 5, f: 1, d: 1.25 },
-          { s: 6, f: 4, d: 0.5 }, { s: 6, f: 4, d: 0.5 }, { s: 6, f: 4, d: 0.75 },
-          { s: 5, f: 4, d: 0.5 }, { s: 5, f: 4, d: 1.25 }
-        ]
-      },
-      {
-        id: 'sandman', title: 'Enter Sandman', artist: 'Metallica', stars: '★★★', tuning: 'Standart',
-        desc: 'Karanlık ve gerilimli Metallica klasiği. 6. ve 5. tellerdeki geçişlere dikkat et!',
-        bpm: 120,
-        steps: [
-          { s: 6, f: 0, d: 0.5 }, { s: 5, f: 7, d: 0.5 }, { s: 4, f: 5, d: 0.5 },
-          { s: 6, f: 6, d: 0.5 }, { s: 6, f: 5, d: 1 }, { s: 5, f: 7, d: 1 },
-          { s: 6, f: 0, d: 0.5 }, { s: 5, f: 7, d: 0.5 }, { s: 4, f: 5, d: 0.5 },
-          { s: 6, f: 6, d: 0.5 }, { s: 6, f: 5, d: 1 }, { s: 5, f: 7, d: 1 }
-        ]
-      },
-      {
-        id: 'duman', title: 'Senden Daha Güzel', artist: 'Duman', stars: '★☆☆', tuning: 'Standart',
-        desc: 'Türkçe rock klasiği! Kolay giriş yürüyüşüyle arkadaşlarına hemen hava atabilirsin.',
-        bpm: 124,
-        steps: [
-          { s: 5, f: 7, d: 0.75 }, { s: 5, f: 7, d: 0.75 }, { s: 5, f: 5, d: 0.75 }, { s: 5, f: 7, d: 1.25 },
-          { s: 5, f: 3, d: 0.75 }, { s: 5, f: 3, d: 0.75 }, { s: 5, f: 2, d: 0.75 }, { s: 5, f: 3, d: 1.25 },
-          { s: 6, f: 5, d: 0.75 }, { s: 6, f: 5, d: 0.75 }, { s: 6, f: 3, d: 0.75 }, { s: 6, f: 5, d: 1.5 }
-        ]
+    const STRING_LABELS = { 6: '6. Tel (Kalın E)', 5: '5. Tel (A)', 4: '4. Tel (D)', 3: '3. Tel (G)', 2: '2. Tel (B)', 1: '1. Tel (İnce e)' };
+    let huntDiff = 'open', huntMode = 'arcade', huntActive = false;
+    let huntScore = 0, huntHits = 0, huntStreak = 0, huntTimeLeft = 60, huntTimerId = null;
+    let huntTarget = null, huntHoldStart = 0;
+
+    function buildHuntPool() {
+      const pool = [];
+      if (huntDiff === 'open') {
+        [6, 5, 4, 3, 2, 1].forEach(s => pool.push({ s, f: 0 }));
+      } else if (huntDiff === 'easy') {
+        [6, 5, 4, 3].forEach(s => [0, 1, 2, 3].forEach(f => pool.push({ s, f })));
+      } else {
+        [6, 5, 4, 3, 2, 1].forEach(s => [0, 1, 2, 3, 4, 5].forEach(f => pool.push({ s, f })));
       }
-    ];
-
-    let activeRiffIdx = 0, riffPlaying = false, riffLoop = false, riffSpeed = 1.0, riffTimeouts = [];
-
-    function renderRiffSelector() {
-      const box = document.getElementById('riffSelector');
-      box.innerHTML = '';
-      RIFFS_DATA.forEach((r, i) => {
-        const isLearned = appState.learnedRiffs.includes(r.id);
-        const btn = document.createElement('button');
-        btn.className = 'riff-pill-card' + (i === activeRiffIdx ? ' active' : '');
-        btn.innerHTML = `
-          ${isLearned ? '<span class="riff-learned-tag">✓ Öğrenildi</span>' : ''}
-          <div class="riff-pill-title">${r.title}</div>
-          <div class="riff-pill-meta"><span>${r.artist}</span><span style="color:var(--warn-flat);">${r.stars}</span></div>
-        `;
-        btn.addEventListener('click', () => {
-          stopRiffPlayback();
-          activeRiffIdx = i;
-          renderRiffSelector();
-          renderActiveRiff();
-        });
-        box.appendChild(btn);
-      });
+      return pool;
     }
 
-    function renderLiveFretboard(activeString = null, activeFret = null) {
-      const w = 640, h = 136, padL = 36, padT = 18, fretCount = 12;
-      const fretW = (w - padL - 16) / fretCount;
-      const strGap = 18;
-      let svg = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block; min-width:560px;" xmlns="http://www.w3.org/2000/svg">`;
+    function pickNextHuntTarget() {
+      const pool = buildHuntPool();
+      let next = pool[Math.floor(Math.random() * pool.length)];
+      if (huntTarget && pool.length > 1) {
+        while (next.s === huntTarget.s && next.f === huntTarget.f) {
+          next = pool[Math.floor(Math.random() * pool.length)];
+        }
+      }
+      const freq = fretFreq(next.s, next.f);
+      huntTarget = { s: next.s, f: next.f, freq, note: freqToNoteName(freq) };
+      huntHoldStart = 0;
+      document.getElementById('huntTargetText').textContent = `${STRING_LABELS[next.s]} — ${next.f === 0 ? 'Boş Tel (0)' : next.f + '. Perde'}`;
+      document.getElementById('huntTargetNote').textContent = `Nota: ${huntTarget.note}`;
+      renderFretboardSVG('huntFretboardWrap', next.s, next.f, 7);
+    }
 
-      // Perde numaraları ve çizgileri
+    function getComboMult(streak) {
+      if (streak >= 10) return 5;
+      if (streak >= 5) return 3;
+      if (streak >= 2) return 2;
+      return 1;
+    }
+
+    function updateHuntHUD() {
+      document.getElementById('huntScore').textContent = huntScore;
+      document.getElementById('huntCombo').textContent = `x${getComboMult(huntStreak)}`;
+      document.getElementById('huntTime').textContent = huntMode === 'arcade' ? `${huntTimeLeft}s` : '♾️';
+      document.getElementById('huntBest').textContent = appState.huntBest;
+    }
+
+    async function startHuntGame() {
+      document.getElementById('huntSummaryBox').style.display = 'none';
+      try {
+        huntActive = true;
+        huntScore = 0; huntHits = 0; huntStreak = 0; huntTimeLeft = 60;
+        pickNextHuntTarget();
+        updateHuntHUD();
+
+        document.getElementById('huntStartBtn').textContent = '⏹️ Oyunu Durdur';
+        document.getElementById('huntStartBtn').className = 'btn btn-accent';
+        document.getElementById('huntListenBtn').disabled = false;
+        document.getElementById('huntSkipBtn').disabled = false;
+        document.getElementById('huntFinishBtn').style.display = huntMode === 'endless' ? 'inline-flex' : 'none';
+        document.getElementById('huntStatusHint').textContent = 'Dinleniyor... Hedef notayı çal!';
+
+        if (huntMode === 'arcade') {
+          clearInterval(huntTimerId);
+          huntTimerId = setInterval(() => {
+            huntTimeLeft--;
+            updateHuntHUD();
+            if (huntTimeLeft <= 0) stopHuntGame(true);
+          }, 1000);
+        }
+
+        await startSharedMic('hunt', freq => {
+          if (!huntActive || !huntTarget) return;
+          if (freq <= 0) {
+            document.getElementById('huntHeardNote').textContent = '--';
+            document.getElementById('huntProxBar').style.width = '0%';
+            huntHoldStart = 0;
+            return;
+          }
+          const heard = freqToNoteName(freq);
+          document.getElementById('huntHeardNote').textContent = heard;
+          const centsDiff = Math.abs(1200 * Math.log2(freq / huntTarget.freq));
+          const prox = Math.max(0, Math.min(100, 100 - (centsDiff / 150) * 100));
+          document.getElementById('huntProxBar').style.width = `${prox}%`;
+
+          if (centsDiff <= 35) {
+            if (!huntHoldStart) huntHoldStart = performance.now();
+            if (performance.now() - huntHoldStart >= 120) {
+              huntHits++;
+              huntStreak++;
+              huntScore += 10 * getComboMult(huntStreak);
+              playArcadeChime();
+              const stage = document.getElementById('huntStage');
+              stage.classList.add('hit-flash');
+              setTimeout(() => stage.classList.remove('hit-flash'), 260);
+              updateHuntHUD();
+              pickNextHuntTarget();
+            }
+          } else {
+            huntHoldStart = 0;
+          }
+        });
+      } catch (e) {
+        huntActive = false;
+        showToast('⚠️ Mikrofon izni alınamadı!');
+      }
+    }
+
+    function stopHuntGame(awardRewards) {
+      if (!huntActive && !huntTimerId) return;
+      huntActive = false;
+      clearInterval(huntTimerId); huntTimerId = null;
+      stopSharedMic();
+      document.getElementById('huntStartBtn').textContent = '▶ Oyunu Başlat (Mikrofon)';
+      document.getElementById('huntStartBtn').className = 'btn btn-primary';
+      document.getElementById('huntListenBtn').disabled = true;
+      document.getElementById('huntSkipBtn').disabled = true;
+      document.getElementById('huntFinishBtn').style.display = 'none';
+
+      if (awardRewards && huntHits > 0) {
+        const earnedXp = Math.min(80, Math.max(10, Math.round(huntHits * 4 + huntScore * 0.15)));
+        if (huntScore > appState.huntBest) appState.huntBest = huntScore;
+        updateStreakIfPractice();
+        awardXp(earnedXp, `🎯 Nota Avı bitti! ${huntHits} isabet (+${earnedXp} XP)`, false);
+
+        const rec = { Tarih: todayStr(), Saat: new Date().toTimeString().slice(0, 5), Sure_Dk: 1, Aktivite: `Nota Avı (${huntHits} isabet)`, Kazanilan_XP: earnedXp, Not: `Skor: ${huntScore}` };
+        appState.pratikGecmisi.unshift(rec);
+        saveLocalState();
+        renderHistory();
+        postToCloud({ action: 'add_pratik', sure_dk: 1, aktivite: rec.Aktivite, xp: earnedXp, not: rec.Not, profil: appState.profil });
+
+        document.getElementById('huntSummaryBox').style.display = 'flex';
+        document.getElementById('huntSummaryText').innerHTML = `<strong>Harika Oyun!</strong> Toplam <strong>${huntHits}</strong> nota avladın, Skor: <strong>${huntScore}</strong>, En İyi Skor: <strong>${appState.huntBest}</strong> (+${earnedXp} XP kazanıldı!)`;
+      }
+      updateHuntHUD();
+    }
+
+    document.getElementById('huntStartBtn').addEventListener('click', () => huntActive ? stopHuntGame(false) : startHuntGame());
+    document.getElementById('huntFinishBtn').addEventListener('click', () => stopHuntGame(true));
+    document.getElementById('huntListenBtn').addEventListener('click', () => {
+      if (huntTarget) playElectricGuitar(huntTarget.freq, 0, 1.4, true);
+    });
+    document.getElementById('huntSkipBtn').addEventListener('click', () => {
+      if (!huntActive) return;
+      huntStreak = 0; updateHuntHUD(); pickNextHuntTarget();
+    });
+    document.querySelectorAll('#huntDiffBtns .seg-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('#huntDiffBtns .seg-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); huntDiff = b.dataset.diff;
+      if (huntActive) pickNextHuntTarget();
+    }));
+    document.querySelectorAll('#huntModeBtns .seg-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('#huntModeBtns .seg-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); huntMode = b.dataset.mode;
+      updateHuntHUD();
+    }));
+
+    /* =========================================================================
+       7. ORTAK KLAVYE SVG ÇİZİCİ + SEKME 3: 7 EFSANE RİFF
+       ========================================================================= */
+    function renderFretboardSVG(containerId, activeString = null, activeFret = null, fretCount = 12) {
+      const w = 640, h = 136, padL = 36, padT = 18;
+      const fretW = (w - padL - 16) / fretCount, strGap = 18;
+      let svg = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block; min-width:480px; margin:0 auto;" xmlns="http://www.w3.org/2000/svg">`;
       for (let f = 0; f <= fretCount; f++) {
         const x = padL + f * fretW;
         svg += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + strGap * 5}" stroke="${f === 0 ? 'var(--text-main)' : 'var(--border-color)'}" stroke-width="${f === 0 ? 4 : 1.5}"/>`;
         if (f > 0) {
           svg += `<text x="${x - fretW / 2}" y="${padT + strGap * 5 + 16}" text-anchor="middle" fill="var(--text-dim)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">${f}</text>`;
-          if ([3, 5, 7, 9, 12].includes(f)) {
-            svg += `<circle cx="${x - fretW / 2}" cy="${padT + strGap * 2.5}" r="3.5" fill="var(--border-color)" opacity="0.7"/>`;
-          }
+          if ([3, 5, 7, 9, 12].includes(f)) svg += `<circle cx="${x - fretW / 2}" cy="${padT + strGap * 2.5}" r="3.5" fill="var(--border-color)" opacity="0.7"/>`;
         }
       }
-
-      // 6 Tel (1 üstte, 6 altta - TAB düzeniyle uyumlu)
       const names = ['e', 'B', 'G', 'D', 'A', 'E'];
       for (let idx = 0; idx < 6; idx++) {
-        const sNum = idx + 1;
-        const y = padT + idx * strGap;
+        const sNum = idx + 1, y = padT + idx * strGap;
         svg += `<text x="14" y="${y + 4}" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">${names[idx]}</text>`;
         svg += `<line x1="${padL}" y1="${y}" x2="${padL + fretCount * fretW}" y2="${y}" stroke="var(--text-dim)" stroke-width="${1.2 + idx * 0.32}"/>`;
-
         if (activeString === sNum && activeFret !== null) {
           const cx = activeFret === 0 ? padL - 8 : padL + (activeFret - 0.5) * fretW;
-          svg += `<circle cx="${cx}" cy="${y}" r="9" fill="var(--accent-2)" stroke="#fff" stroke-width="2"/>`;
+          svg += `<circle cx="${cx}" cy="${y}" r="9.5" fill="var(--accent-2)" stroke="#fff" stroke-width="2"/>`;
           svg += `<text x="${cx}" y="${y + 3.5}" text-anchor="middle" fill="#fff" font-family="JetBrains Mono, monospace" font-size="10" font-weight="900">${activeFret}</text>`;
         }
       }
-
       svg += `</svg>`;
-      document.getElementById('liveFretboardWrap').innerHTML = svg;
+      document.getElementById(containerId).innerHTML = svg;
+    }
+
+    const RIFFS_DATA = [
+      { id: 'smoke', title: 'Smoke on the Water', artist: 'Deep Purple', stars: '★☆☆', desc: 'Rock tarihinin en meşhur 0-3-5 girişi! Sadece 6. telde rahatça çalınır.', bpm: 112,
+        steps: [{s:6,f:0,d:1},{s:6,f:3,d:1},{s:6,f:5,d:1.5},{s:6,f:0,d:1},{s:6,f:3,d:1},{s:6,f:6,d:0.5},{s:6,f:5,d:1.5},{s:6,f:0,d:1},{s:6,f:3,d:1},{s:6,f:5,d:1},{s:6,f:3,d:1},{s:6,f:0,d:2}] },
+      { id: 'seven', title: 'Seven Nation Army', artist: 'The White Stripes', stars: '★☆☆', desc: 'Stadyumları inleten dev rock melodisi! Sadece 5. telde çalınır.', bpm: 120,
+        steps: [{s:5,f:7,d:1.5},{s:5,f:7,d:0.5},{s:5,f:10,d:0.75},{s:5,f:7,d:0.75},{s:5,f:5,d:0.75},{s:5,f:3,d:1.75},{s:5,f:2,d:2}] },
+      { id: 'come', title: 'Come As You Are', artist: 'Nirvana', stars: '★★☆', desc: 'Hipnotik grunge yürüyüşü. Clean veya hafif Overdrive ile harika duyulur.', bpm: 116,
+        steps: [{s:6,f:0,d:0.5},{s:6,f:0,d:0.5},{s:6,f:1,d:0.5},{s:6,f:2,d:1},{s:5,f:0,d:0.5},{s:6,f:2,d:0.5},{s:5,f:0,d:0.5},{s:6,f:2,d:1},{s:6,f:2,d:0.5},{s:6,f:1,d:0.5},{s:6,f:0,d:1},{s:5,f:2,d:1},{s:6,f:0,d:0.5},{s:6,f:0,d:0.5},{s:5,f:2,d:1.5}] },
+      { id: 'iron', title: 'Iron Man', artist: 'Black Sabbath', stars: '★★☆', desc: 'Ağır metalin doğuşu! Metal Distortion tonuyla 6. telde güçlü vuruşlarla çal.', bpm: 104,
+        steps: [{s:6,f:0,d:1.5},{s:6,f:3,d:1.2},{s:6,f:3,d:0.6},{s:6,f:5,d:0.7},{s:6,f:5,d:1.2},{s:6,f:10,d:0.4},{s:6,f:9,d:0.4},{s:6,f:10,d:0.4},{s:6,f:9,d:0.4},{s:6,f:10,d:0.6},{s:6,f:5,d:1},{s:6,f:5,d:0.6},{s:6,f:7,d:0.7},{s:6,f:7,d:1.5}] },
+      { id: 'teen', title: 'Smells Like Teen Spirit', artist: 'Nirvana', stars: '★★☆', desc: '90\'lar rock efsanesi! Basitleştirilmiş yürüyüşle ritmi hemen yakala.', bpm: 116,
+        steps: [{s:6,f:1,d:0.5},{s:6,f:1,d:0.5},{s:6,f:1,d:0.75},{s:5,f:1,d:0.5},{s:5,f:1,d:1.25},{s:6,f:4,d:0.5},{s:6,f:4,d:0.5},{s:6,f:4,d:0.75},{s:5,f:4,d:0.5},{s:5,f:4,d:1.25}] },
+      { id: 'sandman', title: 'Enter Sandman', artist: 'Metallica', stars: '★★★', desc: 'Karanlık ve gerilimli Metallica klasiği. 6. ve 5. tellerdeki geçişlere dikkat!', bpm: 120,
+        steps: [{s:6,f:0,d:0.5},{s:5,f:7,d:0.5},{s:4,f:5,d:0.5},{s:6,f:6,d:0.5},{s:6,f:5,d:1},{s:5,f:7,d:1},{s:6,f:0,d:0.5},{s:5,f:7,d:0.5},{s:4,f:5,d:0.5},{s:6,f:6,d:0.5},{s:6,f:5,d:1},{s:5,f:7,d:1}] },
+      { id: 'duman', title: 'Senden Daha Güzel', artist: 'Duman', stars: '★☆☆', desc: 'Türkçe rock klasiği! Kolay giriş yürüyüşüyle hemen çalabilirsin.', bpm: 124,
+        steps: [{s:5,f:7,d:0.75},{s:5,f:7,d:0.75},{s:5,f:5,d:0.75},{s:5,f:7,d:1.25},{s:5,f:3,d:0.75},{s:5,f:3,d:0.75},{s:5,f:2,d:0.75},{s:5,f:3,d:1.25},{s:6,f:5,d:0.75},{s:6,f:5,d:0.75},{s:6,f:3,d:0.75},{s:6,f:5,d:1.5}] }
+    ];
+
+    function getLearnedList() {
+      return appState.profil.ogrenilen_riffler ? appState.profil.ogrenilen_riffler.split(',').filter(Boolean) : [];
+    }
+
+    let activeRiffIdx = 0, riffPlaying = false, riffLoop = false, riffSpeed = 1.0, riffTimeouts = [];
+
+    function renderRiffSelector() {
+      const box = document.getElementById('riffSelector');
+      const learned = getLearnedList();
+      box.innerHTML = '';
+      RIFFS_DATA.forEach((r, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'riff-pill-card' + (i === activeRiffIdx ? ' active' : '');
+        btn.innerHTML = `${learned.includes(r.id) ? '<span class="riff-learned-tag">✓ Öğrenildi</span>' : ''}<div class="riff-pill-title">${r.title}</div><div class="riff-pill-meta"><span>${r.artist}</span><span style="color:var(--warn-flat);">${r.stars}</span></div>`;
+        btn.addEventListener('click', () => { stopRiffPlayback(); activeRiffIdx = i; renderRiffSelector(); renderActiveRiff(); });
+        box.appendChild(btn);
+      });
     }
 
     function renderActiveRiff() {
       const r = RIFFS_DATA[activeRiffIdx];
       document.getElementById('activeRiffTitle').textContent = `${r.title} — ${r.artist} (${r.stars})`;
-      document.getElementById('activeRiffDesc').textContent = `${r.desc} • Akort: ${r.tuning}`;
-
-      const isLearned = appState.learnedRiffs.includes(r.id);
+      document.getElementById('activeRiffDesc').textContent = r.desc;
+      const isLearned = getLearnedList().includes(r.id);
       const lBtn = document.getElementById('riffLearnedBtn');
-      lBtn.textContent = isLearned ? '✓ Öğrenildi (+50 XP)' : '☐ Öğrendim! (+50 XP)';
+      lBtn.textContent = isLearned ? '✓ Öğrenildi (+40 XP)' : '☐ Öğrendim ✓ (+40 XP)';
       lBtn.className = isLearned ? 'btn btn-success btn-sm' : 'btn btn-sm';
 
-      // Canlı TAB Grid
       const grid = document.getElementById('liveTabGrid');
-      grid.innerHTML = `
-        <div class="tab-labels-col">
-          <div class="tab-cell">e</div><div class="tab-cell">B</div><div class="tab-cell">G</div>
-          <div class="tab-cell">D</div><div class="tab-cell">A</div><div class="tab-cell">E</div>
-        </div>
-      `;
+      grid.innerHTML = `<div class="tab-labels-col"><div class="tab-cell">e</div><div class="tab-cell">B</div><div class="tab-cell">G</div><div class="tab-cell">D</div><div class="tab-cell">A</div><div class="tab-cell">E</div></div>`;
       r.steps.forEach((st, idx) => {
         const col = document.createElement('div');
-        col.className = 'tab-step-col';
-        col.id = `tabStep-${idx}`;
+        col.className = 'tab-step-col'; col.id = `tabStep-${idx}`;
         let html = '';
-        for (let s = 1; s <= 6; s++) {
-          if (st.s === s) html += `<div class="tab-cell has-note">${st.f}</div>`;
-          else html += `<div class="tab-cell">-</div>`;
-        }
+        for (let s = 1; s <= 6; s++) html += st.s === s ? `<div class="tab-cell has-note">${st.f}</div>` : `<div class="tab-cell">-</div>`;
         col.innerHTML = html;
         grid.appendChild(col);
       });
-
-      renderLiveFretboard(r.steps[0].s, r.steps[0].f);
+      renderFretboardSVG('liveFretboardWrap', r.steps[0].s, r.steps[0].f, 12);
     }
 
     function stopRiffPlayback() {
       riffPlaying = false;
-      riffTimeouts.forEach(t => clearTimeout(t));
-      riffTimeouts = [];
+      riffTimeouts.forEach(t => clearTimeout(t)); riffTimeouts = [];
       document.getElementById('riffPlayBtn').textContent = '▶ Riffi Çal';
       document.querySelectorAll('.tab-step-col').forEach(c => c.classList.remove('active-step'));
     }
@@ -2110,32 +2290,21 @@
       stopRiffPlayback();
       riffPlaying = true;
       document.getElementById('riffPlayBtn').textContent = '⏹ Durdur';
-
-      const r = RIFFS_DATA[activeRiffIdx];
-      const ctx = getAudioCtx();
-      const beatSec = (60 / (r.bpm * riffSpeed));
+      const r = RIFFS_DATA[activeRiffIdx], ctx = getAudioCtx(), beatSec = 60 / (r.bpm * riffSpeed);
       let offsetMs = 0;
-
       r.steps.forEach((st, idx) => {
         const durSec = st.d * beatSec;
-        const tid = setTimeout(() => {
+        riffTimeouts.push(setTimeout(() => {
           if (!riffPlaying) return;
           playElectricGuitar(fretFreq(st.s, st.f), ctx.currentTime, Math.max(0.25, durSec * 0.95));
           document.querySelectorAll('.tab-step-col').forEach(c => c.classList.remove('active-step'));
           const col = document.getElementById(`tabStep-${idx}`);
           if (col) col.classList.add('active-step');
-          renderLiveFretboard(st.s, st.f);
-        }, offsetMs);
-        riffTimeouts.push(tid);
+          renderFretboardSVG('liveFretboardWrap', st.s, st.f, 12);
+        }, offsetMs));
         offsetMs += durSec * 1000;
       });
-
-      const endTid = setTimeout(() => {
-        if (!riffPlaying) return;
-        if (riffLoop) startRiffPlayback();
-        else stopRiffPlayback();
-      }, offsetMs + 150);
-      riffTimeouts.push(endTid);
+      riffTimeouts.push(setTimeout(() => { if (riffPlaying) riffLoop ? startRiffPlayback() : stopRiffPlayback(); }, offsetMs + 150));
     }
 
     document.getElementById('riffPlayBtn').addEventListener('click', () => riffPlaying ? stopRiffPlayback() : startRiffPlayback());
@@ -2151,36 +2320,37 @@
     });
     document.getElementById('riffLearnedBtn').addEventListener('click', () => {
       const r = RIFFS_DATA[activeRiffIdx];
-      const idx = appState.learnedRiffs.indexOf(r.id);
+      let list = getLearnedList();
+      const idx = list.indexOf(r.id);
       if (idx === -1) {
-        appState.learnedRiffs.push(r.id);
-        awardXp(50, `🔥 Harika! "${r.title}" riffini öğrendin (+50 XP)`);
+        list.push(r.id);
+        appState.profil.ogrenilen_riffler = list.join(',');
+        awardXp(40, `🔥 Harika! "${r.title}" riffini öğrendin (+40 XP)`);
       } else {
-        appState.learnedRiffs.splice(idx, 1);
-        awardXp(-50);
+        list.splice(idx, 1);
+        appState.profil.ogrenilen_riffler = list.join(',');
+        awardXp(-40);
       }
-      renderRiffSelector();
-      renderActiveRiff();
+      renderRiffSelector(); renderActiveRiff();
     });
 
     /* =========================================================================
-       5. SEKME 3: AKORLAR & POWER CHORD ATÖLYESİ (TIKLANABİLİR TELLER)
+       8. SEKME 4: AKORLAR (11 AKOR)
        ========================================================================= */
     const CHORDS_DATA = [
-      { id: 'E5', cat: 'power', sub: 'En güçlü rock akoru', tip: '6. tel boş, 5. tel 2. perde! Bu şekli klavyede kaydırarak yüzlerce rock şarkısı çalabilirsin.', baseFret: 1, frets: [0, {f:2,n:1}, {f:2,n:3}, null, null, null] },
-      { id: 'A5', cat: 'power', sub: 'Klasik hard rock akoru', tip: '5. tel boş, 4. tel 2. perde. En kalın 6. tele vurmamaya çalış (X).', baseFret: 1, frets: [null, 0, {f:2,n:1}, {f:2,n:3}, null, null] },
+      { id: 'E5', cat: 'power', sub: 'En güçlü rock akoru', tip: '6. tel boş, 5. tel 2. perde! Bu şekli kaydırarak yüzlerce şarkı çalabilirsin.', baseFret: 1, frets: [0, {f:2,n:1}, {f:2,n:3}, null, null, null] },
+      { id: 'G5', cat: 'power', sub: '3. perdeden Power Chord', tip: '6. tel 3. perde + 5. tel 5. perde. Overdrive ile dev gibi tınlar!', baseFret: 3, frets: [{f:3,n:1}, {f:5,n:3}, null, null, null, null] },
+      { id: 'A5', cat: 'power', sub: 'Klasik hard rock akoru', tip: '5. tel boş, 4. tel 2. perde. En kalın 6. tele vurma (X).', baseFret: 1, frets: [null, 0, {f:2,n:1}, {f:2,n:3}, null, null] },
+      { id: 'C5', cat: 'power', sub: 'Punk & Rock favorisi', tip: '5. tel 3. perde + 4. tel 5. perde.', baseFret: 3, frets: [null, {f:3,n:1}, {f:5,n:3}, null, null, null] },
       { id: 'D5', cat: 'power', sub: '5. perdeden Power Chord', tip: 'İşaret parmağın 5. tel 5. perdede, yüzük parmağın 4. tel 7. perdede!', baseFret: 5, frets: [null, {f:5,n:1}, {f:7,n:3}, null, null, null] },
-      { id: 'G5', cat: 'power', sub: '3. perdeden Power Chord', tip: '6. tel 3. perde + 5. tel 5. perde. Overdrive açıkken dev gibi tınlar!', baseFret: 3, frets: [{f:3,n:1}, {f:5,n:3}, null, null, null, null] },
-      { id: 'C5', cat: 'power', sub: 'Punk & Rock favorisi', tip: '5. tel 3. perde + 4. tel 5. perde. Hızlı ritimlerde çok kullanılır.', baseFret: 3, frets: [null, {f:3,n:1}, {f:5,n:3}, null, null, null] },
 
-      { id: 'Em', cat: 'basic', sub: 'En kolay temel akor (2 parmak)', tip: 'Sadece 2 parmakla basılır ve 6 telin tamamına vurulur. İlk öğrenilecek en rahat akor!', baseFret: 1, frets: [0, {f:2,n:2}, {f:2,n:3}, 0, 0, 0] },
-      { id: 'Am', cat: 'basic', sub: 'Duygusal rock/pop akoru', tip: '6. tele vurma (X). Parmaklarını dik tut ki alttaki ince 1. tel temiz tınlasın.', baseFret: 1, frets: [null, 0, {f:2,n:2}, {f:2,n:3}, {f:1,n:1}, 0] },
-      { id: 'C',  cat: 'basic', sub: 'Klasik majör akor', tip: 'Parmaklarını merdiven gibi 1-2-3. perdelere yerleştir. 5. telden aşağıya vur.', baseFret: 1, frets: [null, {f:3,n:3}, {f:2,n:2}, 0, {f:1,n:1}, 0] },
-      { id: 'G',  cat: 'basic', sub: 'Parlak ve dolgun akor', tip: '6 telin tamamı çalınır. Başta biraz esneme ister ama alışınca çok keyiflidir.', baseFret: 1, frets: [{f:3,n:2}, {f:2,n:1}, 0, 0, 0, {f:3,n:3}] },
+      { id: 'Em', cat: 'basic', sub: 'En kolay temel akor (2 parmak)', tip: 'Sadece 2 parmakla basılır ve 6 telin tamamına vurulur.', baseFret: 1, frets: [0, {f:2,n:2}, {f:2,n:3}, 0, 0, 0] },
+      { id: 'Am', cat: 'basic', sub: 'Duygusal rock/pop akoru', tip: '6. tele vurma (X). Parmaklarını dik tut.', baseFret: 1, frets: [null, 0, {f:2,n:2}, {f:2,n:3}, {f:1,n:1}, 0] },
+      { id: 'E',  cat: 'basic', sub: 'Güçlü majör akor', tip: 'Em akoruna 3. tel 1. perdeyi ekle, hepsi bu!', baseFret: 1, frets: [0, {f:2,n:2}, {f:2,n:3}, {f:1,n:1}, 0, 0] },
+      { id: 'A',  cat: 'basic', sub: 'Sık kullanılan majör akor', tip: '2. perdede 3 parmak yan yana. 5. telden aşağıya vur.', baseFret: 1, frets: [null, 0, {f:2,n:1}, {f:2,n:2}, {f:2,n:3}, 0] },
       { id: 'D',  cat: 'basic', sub: 'Üçgen şekilli akor', tip: 'Sadece en ince 4 tele vur (6 ve 5. teller X).', baseFret: 1, frets: [null, null, 0, {f:2,n:1}, {f:3,n:3}, {f:2,n:2}] },
-      { id: 'E',  cat: 'basic', sub: 'Güçlü majör akor', tip: 'Em akoruna 3. tel 1. perdeyi (işaret parmağı) ekle, hepsi bu!', baseFret: 1, frets: [0, {f:2,n:2}, {f:2,n:3}, {f:1,n:1}, 0, 0] }
+      { id: 'C',  cat: 'basic', sub: 'Klasik majör akor', tip: 'Parmaklarını merdiven gibi 1-2-3. perdelere yerleştir.', baseFret: 1, frets: [null, {f:3,n:3}, {f:2,n:2}, 0, {f:1,n:1}, 0] }
     ];
-
     let chordCat = 'power', selectedChordId = 'E5';
     const FINGER_COLORS = { 1: '#00f0ff', 2: '#ffbe0b', 3: '#ff2a85' };
 
@@ -2206,75 +2376,49 @@
 
       const w = 230, h = 210, sx = 42, sy = 36, sg = 28, fg = 36;
       let svg = `<svg class="chord-svg-clickable" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">`;
-      if (c.baseFret > 1) {
-        svg += `<text x="14" y="${sy + 22}" fill="var(--accent-1)" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">${c.baseFret}p</text>`;
-      } else {
-        svg += `<line x1="${sx}" y1="${sy}" x2="${sx + sg * 5}" y2="${sy}" stroke="var(--text-main)" stroke-width="5" stroke-linecap="round"/>`;
-      }
-      for (let f = 0; f <= 4; f++) {
-        svg += `<line x1="${sx}" y1="${sy + f * fg}" x2="${sx + sg * 5}" y2="${sy + f * fg}" stroke="var(--border-color)" stroke-width="2"/>`;
-      }
+      if (c.baseFret > 1) svg += `<text x="14" y="${sy + 22}" fill="var(--accent-1)" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">${c.baseFret}p</text>`;
+      else svg += `<line x1="${sx}" y1="${sy}" x2="${sx + sg * 5}" y2="${sy}" stroke="var(--text-main)" stroke-width="5" stroke-linecap="round"/>`;
+      for (let f = 0; f <= 4; f++) svg += `<line x1="${sx}" y1="${sy + f * fg}" x2="${sx + sg * 5}" y2="${sy + f * fg}" stroke="var(--border-color)" stroke-width="2"/>`;
 
       const strNames = ['E', 'A', 'D', 'G', 'B', 'e'];
       for (let i = 0; i < 6; i++) {
-        const sNum = 6 - i; // 6'dan 1'e
-        const x = sx + i * sg;
-        const v = c.frets[i];
+        const sNum = 6 - i, x = sx + i * sg, v = c.frets[i];
         svg += `<line x1="${x}" y1="${sy}" x2="${x}" y2="${sy + fg * 4}" stroke="var(--text-dim)" stroke-width="${3.2 - i * 0.35}"/>`;
         svg += `<text x="${x}" y="${sy + fg * 4 + 18}" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">${strNames[i]}</text>`;
-
-        if (v === null) {
-          svg += `<text x="${x}" y="${sy - 12}" text-anchor="middle" fill="var(--warn-sharp)" font-size="14" font-weight="900">X</text>`;
-        } else if (v === 0) {
-          svg += `<circle cx="${x}" cy="${sy - 16}" r="6" fill="none" stroke="var(--accent-3)" stroke-width="2.5"/>`;
-        } else {
+        if (v === null) svg += `<text x="${x}" y="${sy - 12}" text-anchor="middle" fill="var(--warn-sharp)" font-size="14" font-weight="900">X</text>`;
+        else if (v === 0) svg += `<circle cx="${x}" cy="${sy - 16}" r="6" fill="none" stroke="var(--accent-3)" stroke-width="2.5"/>`;
+        else {
           const cy = sy + (v.f - c.baseFret + 0.5) * fg;
           svg += `<circle cx="${x}" cy="${cy}" r="12" fill="${FINGER_COLORS[v.n] || 'var(--accent-2)'}"/>`;
           svg += `<text x="${x}" y="${cy + 4.5}" text-anchor="middle" fill="#05080f" font-family="JetBrains Mono, monospace" font-size="12" font-weight="900">${v.n}</text>`;
         }
-
-        // Tıklanabilir görünmez tel alanı
-        if (v !== null) {
-          const fretVal = v === 0 ? 0 : v.f;
-          svg += `<rect x="${x - 12}" y="${sy - 24}" width="24" height="${fg * 4 + 34}" fill="transparent" data-str="${sNum}" data-fret="${fretVal}" class="clickable-string"/>`;
-        }
+        if (v !== null) svg += `<rect x="${x - 12}" y="${sy - 24}" width="24" height="${fg * 4 + 34}" fill="transparent" data-str="${sNum}" data-fret="${v === 0 ? 0 : v.f}" class="clickable-string"/>`;
       }
       svg += `</svg>`;
       const container = document.getElementById('chordSvgContainer');
       container.innerHTML = svg;
-
       container.querySelectorAll('.clickable-string').forEach(rect => {
-        rect.addEventListener('click', () => {
-          playElectricGuitar(fretFreq(Number(rect.dataset.str), Number(rect.dataset.fret)), 0, 1.3);
-        });
+        rect.addEventListener('click', () => playElectricGuitar(fretFreq(Number(rect.dataset.str), Number(rect.dataset.fret)), 0, 1.3));
       });
     }
 
     document.getElementById('strumChordBtn').addEventListener('click', () => {
-      const c = CHORDS_DATA.find(x => x.id === selectedChordId);
-      const ctx = getAudioCtx(), now = ctx.currentTime;
+      const c = CHORDS_DATA.find(x => x.id === selectedChordId), ctx = getAudioCtx(), now = ctx.currentTime;
       let delay = 0;
       c.frets.forEach((v, i) => {
         if (v !== null) {
-          const sNum = 6 - i, fVal = v === 0 ? 0 : v.f;
-          playElectricGuitar(fretFreq(sNum, fVal), now + delay, 1.45);
+          playElectricGuitar(fretFreq(6 - i, v === 0 ? 0 : v.f), now + delay, 1.45);
           delay += 0.032;
         }
       });
     });
-
-    document.querySelectorAll('#chordFilterBtns .seg-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('#chordFilterBtns .seg-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        chordCat = btn.dataset.cat;
-        renderChordList();
-        renderChordStage();
-      });
-    });
+    document.querySelectorAll('#chordFilterBtns .seg-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('#chordFilterBtns .seg-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active'); chordCat = btn.dataset.cat; renderChordList(); renderChordStage();
+    }));
 
     /* =========================================================================
-       6. SEKME 4: DAVUL KUTUSU, BAS EŞLİĞİ & ÖRÜMCEK EGZERSİZİ
+       9. SEKME 5: DAVUL, ÖRÜMCEK ISINMA & PRATİK SAYACI
        ========================================================================= */
     let drumPlaying = false, drumBpm = 95, drumStyle = 'rock', bassMode = 'off';
     let currentStep = 0, nextNoteTime = 0, drumTimer = null, tapTimes = [];
@@ -2286,7 +2430,6 @@
       blues: { k: [1,0,0,1,1,0,0,0], s: [0,0,1,0,0,0,1,0], h: [1,0,1,1,1,0,1,1] },
       pop:   { k: [1,0,0,0,0,1,0,0], s: [0,0,1,0,0,0,1,0], h: [1,1,1,1,1,1,1,1] }
     };
-
     const BASS_LINES = {
       em: [82.41, 0, 82.41, 0, 98.00, 0, 110.00, 0],
       am: [110.00, 0, 110.00, 0, 130.81, 0, 146.83, 0],
@@ -2322,8 +2465,7 @@
       osc.type = 'sawtooth'; osc.frequency.setValueAtTime(freq, t);
       flt.type = 'lowpass'; flt.frequency.setValueAtTime(380, t);
       g.gain.setValueAtTime(0.35, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
-      osc.connect(flt); flt.connect(g); g.connect(ctx.destination);
-      osc.start(t); osc.stop(t + 0.3);
+      osc.connect(flt); flt.connect(g); g.connect(ctx.destination); osc.start(t); osc.stop(t + 0.3);
     }
 
     function drumScheduler() {
@@ -2334,14 +2476,12 @@
         if (p.s[step]) playSnare(t);
         if (p.h[step]) playHat(t);
         if (bassMode !== 'off' && BASS_LINES[bassMode][step]) playBassNote(BASS_LINES[bassMode][step], t);
-
         const delay = Math.max(0, (t - audioCtx.currentTime) * 1000);
         setTimeout(() => {
           if (!drumPlaying) return;
           for (let i = 0; i < 8; i++) document.getElementById(`step${i}`).classList.remove('lit-downbeat', 'lit-normal');
           document.getElementById(`step${step}`).classList.add(step === 0 ? 'lit-downbeat' : 'lit-normal');
         }, delay);
-
         nextNoteTime += secPer8th;
         currentStep = (currentStep + 1) % 8;
       }
@@ -2359,7 +2499,6 @@
         drumToggleBtn.textContent = '⏹ DAVULU DURDUR'; drumToggleBtn.classList.add('playing');
       }
     });
-
     document.querySelectorAll('#drumStyleBtns .style-btn').forEach(b => b.addEventListener('click', () => {
       document.querySelectorAll('#drumStyleBtns .style-btn').forEach(x => x.classList.remove('active'));
       b.classList.add('active'); drumStyle = b.dataset.style;
@@ -2373,17 +2512,15 @@
     });
     document.getElementById('tapTempoBtn').addEventListener('click', () => {
       const now = performance.now();
-      tapTimes = tapTimes.filter(t => now - t < 2500);
-      tapTimes.push(now);
+      tapTimes = tapTimes.filter(t => now - t < 2500); tapTimes.push(now);
       if (tapTimes.length >= 2) {
         const avg = (tapTimes[tapTimes.length - 1] - tapTimes[0]) / (tapTimes.length - 1);
         drumBpm = Math.max(55, Math.min(160, Math.round(60000 / avg)));
-        document.getElementById('bpmVal').textContent = drumBpm;
-        document.getElementById('bpmSlider').value = drumBpm;
+        document.getElementById('bpmVal').textContent = drumBpm; document.getElementById('bpmSlider').value = drumBpm;
       }
     });
 
-    // Örümcek Parmak Isınma
+    // Örümcek Isınma
     let spiderTimer = null, spiderStep = 0, spiderBpm = 75;
     function playClick(high) {
       const ctx = getAudioCtx(), osc = ctx.createOscillator(), g = ctx.createGain();
@@ -2399,95 +2536,242 @@
     const spiderToggleBtn = document.getElementById('spiderToggleBtn');
     spiderToggleBtn.addEventListener('click', () => {
       if (spiderTimer) {
-        clearInterval(spiderTimer); spiderTimer = null;
-        spiderToggleBtn.textContent = '▶ Başlat';
+        clearInterval(spiderTimer); spiderTimer = null; spiderToggleBtn.textContent = '▶ Başlat';
         for (let i = 1; i <= 4; i++) document.getElementById(`fpad${i}`).classList.remove('active');
       } else {
-        spiderStep = 0; tickSpider();
-        spiderTimer = setInterval(tickSpider, 60000 / spiderBpm);
-        spiderToggleBtn.textContent = '⏹ Durdur';
+        spiderStep = 0; tickSpider(); spiderTimer = setInterval(tickSpider, 60000 / spiderBpm); spiderToggleBtn.textContent = '⏹ Durdur';
       }
     });
     document.getElementById('spiderBpmSlider').addEventListener('input', e => {
-      spiderBpm = Number(e.target.value);
-      document.getElementById('spiderBpmVal').textContent = spiderBpm;
+      spiderBpm = Number(e.target.value); document.getElementById('spiderBpmVal').textContent = spiderBpm;
       if (spiderTimer) { clearInterval(spiderTimer); spiderTimer = setInterval(tickSpider, 60000 / spiderBpm); }
     });
 
-    /* =========================================================================
-       7. SEKME 5: GÖREVLER & PRATİK KRONOMETRESİ
-       ========================================================================= */
-    function renderQuests() {
-      const list = document.getElementById('questList');
-      list.innerHTML = '';
-      appState.quests.forEach(q => {
-        const item = document.createElement('div');
-        item.className = 'quest-item' + (q.done ? ' done' : '');
-        item.innerHTML = `<div class="quest-left"><div class="quest-check">${q.done ? '✓' : ''}</div><div class="quest-text">${q.text}</div></div><div class="quest-xp">+${q.xp} XP</div>`;
-        item.addEventListener('click', () => {
-          q.done = !q.done;
-          awardXp(q.done ? q.xp : -q.xp, q.done ? `⚡ Görev tamam! +${q.xp} XP` : null);
-          renderQuests();
-        });
-        list.appendChild(item);
-      });
-    }
-    document.getElementById('resetQuestsBtn').addEventListener('click', () => {
-      appState.quests.forEach(q => q.done = false);
-      saveState(); renderQuests(); showToast('🌅 Görevler sıfırlandı!');
-    });
-
-    // Geri Sayım Pratik Kronometresi
+    // Pratik Sayacı -> Google Sheets'e add_pratik Kaydı
     let timerPresetMin = 5, timerSecLeft = 300, timerInterval = null;
     function updateTimerUI() {
       const m = Math.floor(timerSecLeft / 60), s = timerSecLeft % 60;
       document.getElementById('timerDisplay').textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
     }
-    document.querySelectorAll('[data-preset]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        if (timerInterval) { clearInterval(timerInterval); timerInterval = null; document.getElementById('timerStartBtn').textContent = '▶ Başlat'; }
-        timerPresetMin = Number(btn.dataset.preset);
-        timerSecLeft = timerPresetMin * 60;
-        updateTimerUI();
-      });
-    });
-    const timerStartBtn = document.getElementById('timerStartBtn');
-    timerStartBtn.addEventListener('click', () => {
-      if (timerInterval) {
-        clearInterval(timerInterval); timerInterval = null; timerStartBtn.textContent = '▶ Devam Et';
-      } else {
-        timerStartBtn.textContent = '⏸ Duraklat';
+    function completePracticeSession() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+      document.getElementById('timerStartBtn').textContent = '▶ Başlat';
+      const xpEarned = timerPresetMin * 6;
+      updateStreakIfPractice();
+      awardXp(xpEarned, `🎉 ${timerPresetMin} dk pratik tamamlandı! (+${xpEarned} XP)`, false);
+
+      const rec = { Tarih: todayStr(), Saat: new Date().toTimeString().slice(0, 5), Sure_Dk: timerPresetMin, Aktivite: 'Zamanlı Pratik', Kazanilan_XP: xpEarned, Not: `${timerPresetMin} dk seans` };
+      appState.pratikGecmisi.unshift(rec);
+      saveLocalState();
+      renderHistory();
+      postToCloud({ action: 'add_pratik', sure_dk: timerPresetMin, aktivite: rec.Aktivite, xp: xpEarned, not: rec.Not, profil: appState.profil });
+
+      timerSecLeft = timerPresetMin * 60;
+      updateTimerUI();
+    }
+    document.querySelectorAll('[data-preset]').forEach(btn => btn.addEventListener('click', () => {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; document.getElementById('timerStartBtn').textContent = '▶ Başlat'; }
+      timerPresetMin = Number(btn.dataset.preset); timerSecLeft = timerPresetMin * 60; updateTimerUI();
+    }));
+    document.getElementById('timerStartBtn').addEventListener('click', () => {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; document.getElementById('timerStartBtn').textContent = '▶ Devam'; }
+      else {
+        document.getElementById('timerStartBtn').textContent = '⏸ Duraklat';
         timerInterval = setInterval(() => {
-          timerSecLeft--;
-          updateTimerUI();
-          if (timerSecLeft <= 0) {
-            clearInterval(timerInterval); timerInterval = null;
-            timerStartBtn.textContent = '▶ Başlat';
-            appState.totalMin += timerPresetMin;
-            awardXp(40, `🎉 ${timerPresetMin} dakikalık pratik tamamlandı! (+40 XP)`);
-            timerSecLeft = timerPresetMin * 60;
-            updateTimerUI();
-          }
+          timerSecLeft--; updateTimerUI();
+          if (timerSecLeft <= 0) completePracticeSession();
         }, 1000);
       }
     });
+    document.getElementById('timerCompleteBtn').addEventListener('click', completePracticeSession);
     document.getElementById('timerResetBtn').addEventListener('click', () => {
       if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
-      timerSecLeft = timerPresetMin * 60; timerStartBtn.textContent = '▶ Başlat'; updateTimerUI();
+      timerSecLeft = timerPresetMin * 60; document.getElementById('timerStartBtn').textContent = '▶ Başlat'; updateTimerUI();
     });
 
     /* =========================================================================
-       8. BAŞLATMA
+       10. SEKME 6: GÖREVLER, ÖDÜL DÜKKANI & PRATİK GEÇMİŞİ
        ========================================================================= */
-    applyTheme(appState.theme);
-    renderProfile();
-    renderHeadstock();
-    renderRiffSelector();
-    renderActiveRiff();
-    renderChordList();
-    renderChordStage();
-    renderQuests();
-    updateTimerUI();
+    function renderQuests() {
+      const list = document.getElementById('questList');
+      list.innerHTML = '';
+      appState.gorevler.forEach(q => {
+        const done = q.Tamamlandi === true || String(q.Tamamlandi).toLowerCase() === 'true';
+        const item = document.createElement('div');
+        item.className = 'quest-item' + (done ? ' done' : '');
+        item.innerHTML = `
+          <div class="quest-left">
+            <div class="quest-check">${done ? '✓' : ''}</div>
+            <div class="quest-text">${q.Gorev}<span class="cat-tag">${q.Kategori || 'Genel'}</span></div>
+          </div>
+          <div class="quest-xp">+${q.XP} XP</div>
+        `;
+        item.addEventListener('click', () => {
+          const newState = !done;
+          q.Tamamlandi = newState;
+          const xpDelta = newState ? Number(q.XP || 20) : -Number(q.XP || 20);
+          if (newState) updateStreakIfPractice();
+          awardXp(xpDelta, newState ? `⚡ Görev tamam! +${q.XP} XP` : null, false);
+          renderQuests();
+          postToCloud({ action: 'toggle_gorev', id: q.ID, tamamlandi: newState, profil: appState.profil });
+        });
+        list.appendChild(item);
+      });
+    }
+
+    let pendingReward = null;
+    const rewardModal = document.getElementById('rewardModal');
+    document.getElementById('cancelRewardBtn').addEventListener('click', () => { pendingReward = null; rewardModal.classList.remove('open'); });
+    document.getElementById('confirmRewardBtn').addEventListener('click', async () => {
+      if (!pendingReward) return;
+      const r = pendingReward;
+      rewardModal.classList.remove('open');
+      const res = await postToCloud({ action: 'talep_odul', id: r.ID });
+      if (res && res.ok) {
+        if (res.profil) appState.profil.xp = Number(res.profil.xp || 0);
+        if (Array.isArray(res.oduller)) appState.oduller = res.oduller;
+        saveLocalState();
+        renderProfile(); renderRewards(); launchConfetti();
+        showToast(`🎁 "${r.Odul_Adi}" talep edildi! Haber gönderildi!`);
+      } else {
+        showToast(`⚠️ ${res?.hata || 'Ödül talep edilemedi (çevrimdışı olabilirsin).'}`);
+      }
+      pendingReward = null;
+    });
+
+    function renderRewards() {
+      const grid = document.getElementById('rewardGrid');
+      grid.innerHTML = '';
+      appState.oduller.forEach(r => {
+        const cost = Number(r.Gerekli_XP || 0);
+        const claimed = String(r.Durum || '').toLowerCase() !== 'mevcut';
+        const pct = Math.min(100, Math.round((appState.profil.xp / Math.max(1, cost)) * 100));
+        const canClaim = !claimed && appState.profil.xp >= cost;
+
+        const card = document.createElement('div');
+        card.className = 'reward-card' + (claimed ? ' claimed' : '');
+        card.innerHTML = `
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+              <strong style="font-size:0.98rem;">${r.Odul_Adi}</strong>
+              <span style="font-family:var(--font-mono); font-size:0.82rem; font-weight:800; color:var(--accent-1);">${cost} XP</span>
+            </div>
+            <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:10px;">${r.Aciklama || ''}</div>
+            <div class="reward-prog-track"><div class="reward-prog-fill" style="width:${claimed ? 100 : pct}%"></div></div>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span style="font-size:0.74rem; color:var(--text-muted);">${claimed ? '✅ ' + r.Durum : `%${pct} tamamlandı`}</span>
+            <button class="btn btn-sm ${canClaim ? 'btn-success' : ''}" ${canClaim ? '' : 'disabled'}>
+              ${claimed ? 'Talep Edildi ✓' : (canClaim ? '🎁 Ödülü Talep Et' : `${Math.max(0, cost - appState.profil.xp)} XP Kaldı`)}
+            </button>
+          </div>
+        `;
+        const btn = card.querySelector('button');
+        if (canClaim) {
+          btn.addEventListener('click', () => {
+            pendingReward = r;
+            document.getElementById('rewardModalText').innerHTML = `<strong>${r.Odul_Adi}</strong> ödülünü talep ettiğinde hesabından <strong>${cost} XP</strong> düşülecek ve haber gönderilecek. Emin misin?`;
+            rewardModal.classList.add('open');
+          });
+        }
+        grid.appendChild(card);
+      });
+    }
+
+    function renderHistory() {
+      const box = document.getElementById('historyList');
+      if (!appState.pratikGecmisi.length) {
+        box.innerHTML = '<div style="font-size:0.84rem; color:var(--text-muted);">Henüz pratik kaydı yok. Pratik Sayacı veya Nota Avı ile ilk kaydını oluştur!</div>';
+        return;
+      }
+      box.innerHTML = '';
+      appState.pratikGecmisi.slice(0, 12).forEach(h => {
+        const row = document.createElement('div');
+        row.className = 'history-row';
+        row.innerHTML = `
+          <div><strong>${h.Aktivite || 'Pratik'}</strong> <span style="color:var(--text-dim);">(${h.Tarih || ''} ${h.Saat || ''})</span></div>
+          <div style="font-family:var(--font-mono); color:var(--accent-3); font-weight:800;">${h.Sure_Dk || 0} dk • +${h.Kazanilan_XP || 0} XP</div>
+        `;
+        box.appendChild(row);
+      });
+    }
+
+    /* =========================================================================
+       11. SEKME 7: YOUTUBE DERS KÖŞESİ & AKORDİYON REHBER
+       ========================================================================= */
+    function parseYouTubeId(url) {
+      if (!url) return null;
+      const m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+      return m ? m[1] : null;
+    }
+
+    function renderLessons() {
+      const box = document.getElementById('lessonContainer');
+      const activeLessons = appState.dersler.filter(d => parseYouTubeId(d.Youtube_Linki));
+      if (!activeLessons.length) {
+        box.innerHTML = `
+          <div class="tip-box">
+            <span>🎬</span>
+            <div><strong>Henüz aktif ders eklenmemiş.</strong> Google Sheets dosyasındaki <strong>"Dersler"</strong> sekmesine beğendiğin YouTube gitar dersinin linkini yapıştırıp <strong>Aktif</strong> kutusunu işaretlediğinde burada reklamsız olarak görünür!</div>
+          </div>
+        `;
+        return;
+      }
+      const grid = document.createElement('div');
+      grid.className = 'lesson-grid';
+      activeLessons.forEach(d => {
+        const vid = parseYouTubeId(d.Youtube_Linki);
+        const watched = d.Izledi === true || String(d.Izledi).toLowerCase() === 'true';
+        const card = document.createElement('div');
+        card.className = 'lesson-card';
+        card.innerHTML = `
+          <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0" allowfullscreen loading="lazy"></iframe></div>
+          <div class="lesson-body">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <strong style="font-size:0.92rem;">${d.Baslik || 'Gitar Dersi'}</strong>
+              <span class="cat-tag">${d.Seviye || 'Başlangıç'}</span>
+            </div>
+            <button class="btn btn-sm ${watched ? 'btn-success' : ''}">${watched ? '✓ İzlendi' : '☐ İzledim ✓'}</button>
+          </div>
+        `;
+        card.querySelector('button').addEventListener('click', () => {
+          d.Izledi = !watched;
+          saveLocalState();
+          renderLessons();
+          postToCloud({ action: 'toggle_ders', id: d.ID, izledi: d.Izledi });
+        });
+        grid.appendChild(card);
+      });
+      box.innerHTML = '';
+      box.appendChild(grid);
+    }
+
+    document.querySelectorAll('#guideAccordion .acc-btn').forEach(btn => {
+      btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
+    });
+
+    /* =========================================================================
+       12. BAŞLATMA
+       ========================================================================= */
+    function renderAll() {
+      applyTheme(appState.profil.tema, false);
+      renderProfile();
+      renderHeadstock();
+      renderFretboardSVG('huntFretboardWrap', 6, 0, 7);
+      updateHuntHUD();
+      renderRiffSelector();
+      renderActiveRiff();
+      renderChordList();
+      renderChordStage();
+      renderQuests();
+      renderRewards();
+      renderHistory();
+      renderLessons();
+      updateTimerUI();
+    }
+
+    renderAll();
+    fetchFromCloud(false);
   </script>
 </body>
 </html>
