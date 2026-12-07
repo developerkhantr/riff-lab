@@ -1,0 +1,38 @@
+{
+  "name": "RIFF LAB — Elektro Gitar İstasyonu",
+  "short_name": "RIFF LAB",
+  "description": "Akort, Mini Amfi, FX Pedallar, İlk Riffler, Hatasız Solo ve Arcade Oyunlar",
+  "start_url": "/riff-lab/",
+  "scope": "/riff-lab/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Akort Aleti",
+      "short_name": "Akort",
+      "url": "/riff-lab/#tuner"
+    },
+    {
+      "name": "Nota Avı Oyunu",
+      "short_name": "Oyunlar",
+      "url": "/riff-lab/#games"
+    }
+  ]
+}
